@@ -1,0 +1,7 @@
+2026/01/08-21:24:45.480 9b70 Reusing MANIFEST C:\Users\vgams\Desktop\Vanderbilt\sneakers_project\pw_profile\Default\IndexedDB\https_stockx.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/08-21:24:45.481 9b70 Recovering log #4
+2026/01/08-21:24:45.483 9b70 Reusing old log C:\Users\vgams\Desktop\Vanderbilt\sneakers_project\pw_profile\Default\IndexedDB\https_stockx.com_0.indexeddb.leveldb/000004.log 
+2026/01/08-21:24:45.515 9b70 Level-0 table #8: started
+2026/01/08-21:24:45.522 9b70 Level-0 table #8: 12598 bytes OK
+2026/01/08-21:24:45.527 9b70 Delete type=0 #4
+2026/01/08-21:24:45.528 9b70 Manual compaction at level-0 from '\x00\x11\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x12\x00\x00\x00' @ 0 : 0; will stop at (end)

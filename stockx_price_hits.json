@@ -1,0 +1,4437 @@
+[
+  {
+    "url": "https://stockx.com/api/p/e",
+    "found": {
+      "market": {
+        "state": {
+          "lowestAsk": {
+            "amount": 172,
+            "chainId": "14829513491701470979"
+          },
+          "highestBid": {
+            "amount": 135
+          },
+          "askServiceLevels": {
+            "expressNextDay": {
+              "count": 0,
+              "lowest": null,
+              "delivery": null
+            },
+            "expressExpedited": {
+              "count": 0,
+              "lowest": null,
+              "delivery": null
+            },
+            "expressStandard": {
+              "count": 0,
+              "lowest": null,
+              "delivery": null
+            },
+            "standard": {
+              "count": 145,
+              "lowest": {
+                "amount": 172,
+                "chainId": "14829513491701470979"
+              }
+            }
+          },
+          "numberOfAsks": 145,
+          "numberOfBids": 7
+        },
+        "salesInformation": {
+          "lastSale": 205,
+          "salesLast72Hours": 1
+        },
+        "statistics": {
+          "lastSale": {
+            "amount": 205,
+            "changePercentage": 0.1006,
+            "changeValue": 21,
+            "sameFees": null
+          }
+        }
+      },
+      "lowestAsk": {
+        "amount": 172,
+        "chainId": "14829513491701470979"
+      },
+      "highestBid": {
+        "amount": 135
+      }
+    },
+    "raw": {
+      "data": {
+        "product": {
+          "id": "019b51b5-fd70-76bf-9984-44a92762ff34",
+          "urlKey": "air-jordan-luka-5-venom",
+          "listingType": "STANDARD",
+          "title": "Jordan Luka 5 Venom",
+          "uuid": "019b51b5-fd70-76bf-9984-44a92762ff34",
+          "contentGroup": "sneakers",
+          "sizeDescriptor": "Size",
+          "productCategory": "sneakers",
+          "lockBuying": false,
+          "lockSelling": false,
+          "media": {
+            "imageUrl": "https://images.stockx.com/images/Air-Jordan-Luka-5-Venom.jpg?fit=fill&bg=FFFFFF&w=700&h=500&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1766605329"
+          },
+          "minimumBid": 1,
+          "market": {
+            "state": {
+              "lowestAsk": {
+                "amount": 172,
+                "chainId": "14829513491701470979"
+              },
+              "highestBid": {
+                "amount": 135
+              },
+              "askServiceLevels": {
+                "expressNextDay": {
+                  "count": 0,
+                  "lowest": null,
+                  "delivery": null
+                },
+                "expressExpedited": {
+                  "count": 0,
+                  "lowest": null,
+                  "delivery": null
+                },
+                "expressStandard": {
+                  "count": 0,
+                  "lowest": null,
+                  "delivery": null
+                },
+                "standard": {
+                  "count": 145,
+                  "lowest": {
+                    "amount": 172,
+                    "chainId": "14829513491701470979"
+                  }
+                }
+              },
+              "numberOfAsks": 145,
+              "numberOfBids": 7
+            },
+            "salesInformation": {
+              "lastSale": 205,
+              "salesLast72Hours": 1
+            },
+            "statistics": {
+              "lastSale": {
+                "amount": 205,
+                "changePercentage": 0.1006,
+                "changeValue": 21,
+                "sameFees": null
+              }
+            }
+          },
+          "variants": [
+            {
+              "id": "019b51b6-f13c-7cd0-9f40-d2fae54a9d90",
+              "market": {
+                "state": {
+                  "lowestAsk": {
+                    "amount": 185,
+                    "chainId": "14829803650699460600"
+                  },
+                  "highestBid": null,
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 1,
+                      "lowest": {
+                        "amount": 185,
+                        "chainId": "14829803650699460600"
+                      }
+                    }
+                  },
+                  "numberOfAsks": 1,
+                  "numberOfBids": 0
+                },
+                "salesInformation": {
+                  "lastSale": 0,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 0,
+                    "changePercentage": null,
+                    "changeValue": 0,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f13c-7789-a5e6-46d11823b8bf",
+              "market": {
+                "state": {
+                  "lowestAsk": {
+                    "amount": 185,
+                    "chainId": "14829803653816668525"
+                  },
+                  "highestBid": null,
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 1,
+                      "lowest": {
+                        "amount": 185,
+                        "chainId": "14829803653816668525"
+                      }
+                    }
+                  },
+                  "numberOfAsks": 1,
+                  "numberOfBids": 0
+                },
+                "salesInformation": {
+                  "lastSale": 0,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 0,
+                    "changePercentage": null,
+                    "changeValue": 0,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f13c-7b9d-bf63-cb39f2123400",
+              "market": {
+                "state": {
+                  "lowestAsk": {
+                    "amount": 180,
+                    "chainId": "14823409930013649715"
+                  },
+                  "highestBid": null,
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 7,
+                      "lowest": {
+                        "amount": 180,
+                        "chainId": "14823409930013649715"
+                      }
+                    }
+                  },
+                  "numberOfAsks": 7,
+                  "numberOfBids": 0
+                },
+                "salesInformation": {
+                  "lastSale": 0,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 0,
+                    "changePercentage": null,
+                    "changeValue": 0,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f155-7253-bbaa-9e63b0dd44dc",
+              "market": {
+                "state": {
+                  "lowestAsk": {
+                    "amount": 181,
+                    "chainId": "14823409930964088624"
+                  },
+                  "highestBid": null,
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 7,
+                      "lowest": {
+                        "amount": 181,
+                        "chainId": "14823409930964088624"
+                      }
+                    }
+                  },
+                  "numberOfAsks": 7,
+                  "numberOfBids": 0
+                },
+                "salesInformation": {
+                  "lastSale": 0,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 0,
+                    "changePercentage": null,
+                    "changeValue": 0,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f13c-7a30-b619-fa09e5ad6e5c",
+              "market": {
+                "state": {
+                  "lowestAsk": {
+                    "amount": 175,
+                    "chainId": "14829513489762527485"
+                  },
+                  "highestBid": null,
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 14,
+                      "lowest": {
+                        "amount": 175,
+                        "chainId": "14829513489762527485"
+                      }
+                    }
+                  },
+                  "numberOfAsks": 14,
+                  "numberOfBids": 0
+                },
+                "salesInformation": {
+                  "lastSale": 0,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 0,
+                    "changePercentage": null,
+                    "changeValue": 0,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f13d-700e-9694-4d5204b824e9",
+              "market": {
+                "state": {
+                  "lowestAsk": {
+                    "amount": 175,
+                    "chainId": "14829513493772865463"
+                  },
+                  "highestBid": null,
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 12,
+                      "lowest": {
+                        "amount": 175,
+                        "chainId": "14829513493772865463"
+                      }
+                    }
+                  },
+                  "numberOfAsks": 12,
+                  "numberOfBids": 0
+                },
+                "salesInformation": {
+                  "lastSale": 0,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 0,
+                    "changePercentage": null,
+                    "changeValue": 0,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f155-7b9a-9d6e-871c0ffa68a5",
+              "market": {
+                "state": {
+                  "lowestAsk": {
+                    "amount": 175,
+                    "chainId": "14829513493202389841"
+                  },
+                  "highestBid": null,
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 12,
+                      "lowest": {
+                        "amount": 175,
+                        "chainId": "14829513493202389841"
+                      }
+                    }
+                  },
+                  "numberOfAsks": 12,
+                  "numberOfBids": 0
+                },
+                "salesInformation": {
+                  "lastSale": 188,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 188,
+                    "changePercentage": -0.0168,
+                    "changeValue": -3,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f13c-7f1e-98b2-0b43fd0f7590",
+              "market": {
+                "state": {
+                  "lowestAsk": {
+                    "amount": 175,
+                    "chainId": "14829513494743283931"
+                  },
+                  "highestBid": {
+                    "amount": 40
+                  },
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 12,
+                      "lowest": {
+                        "amount": 175,
+                        "chainId": "14829513494743283931"
+                      }
+                    }
+                  },
+                  "numberOfAsks": 12,
+                  "numberOfBids": 1
+                },
+                "salesInformation": {
+                  "lastSale": 0,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 0,
+                    "changePercentage": null,
+                    "changeValue": 0,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f151-7b62-8a0e-25685ca8a7f3",
+              "market": {
+                "state": {
+                  "lowestAsk": {
+                    "amount": 175,
+                    "chainId": "14829513490126161224"
+                  },
+                  "highestBid": {
+                    "amount": 100
+                  },
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 13,
+                      "lowest": {
+                        "amount": 175,
+                        "chainId": "14829513490126161224"
+                      }
+                    }
+                  },
+                  "numberOfAsks": 13,
+                  "numberOfBids": 2
+                },
+                "salesInformation": {
+                  "lastSale": 199,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 199,
+                    "changePercentage": null,
+                    "changeValue": 0,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f157-7d7d-98df-a7d4283f83c8",
+              "market": {
+                "state": {
+                  "lowestAsk": {
+                    "amount": 175,
+                    "chainId": "14829513492718581699"
+                  },
+                  "highestBid": null,
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 13,
+                      "lowest": {
+                        "amount": 175,
+                        "chainId": "14829513492718581699"
+                      }
+                    }
+                  },
+                  "numberOfAsks": 13,
+                  "numberOfBids": 0
+                },
+                "salesInformation": {
+                  "lastSale": 0,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 0,
+                    "changePercentage": null,
+                    "changeValue": 0,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f157-7e73-b996-f1388f449de8",
+              "market": {
+                "state": {
+                  "lowestAsk": {
+                    "amount": 172,
+                    "chainId": "14829513491701470979"
+                  },
+                  "highestBid": {
+                    "amount": 76
+                  },
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 13,
+                      "lowest": {
+                        "amount": 172,
+                        "chainId": "14829513491701470979"
+                      }
+                    }
+                  },
+                  "numberOfAsks": 13,
+                  "numberOfBids": 3
+                },
+                "salesInformation": {
+                  "lastSale": 185,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 185,
+                    "changePercentage": -0.3096,
+                    "changeValue": -57,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f13c-7b4e-8f09-757c143f1e8f",
+              "market": {
+                "state": {
+                  "lowestAsk": {
+                    "amount": 180,
+                    "chainId": "14830093760210177598"
+                  },
+                  "highestBid": null,
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 8,
+                      "lowest": {
+                        "amount": 180,
+                        "chainId": "14830093760210177598"
+                      }
+                    }
+                  },
+                  "numberOfAsks": 8,
+                  "numberOfBids": 0
+                },
+                "salesInformation": {
+                  "lastSale": 205,
+                  "salesLast72Hours": 1
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 205,
+                    "changePercentage": -0.3463,
+                    "changeValue": -71,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f156-7785-a601-e1d1425206be",
+              "market": {
+                "state": {
+                  "lowestAsk": {
+                    "amount": 175,
+                    "chainId": "14829513493055930288"
+                  },
+                  "highestBid": null,
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 13,
+                      "lowest": {
+                        "amount": 175,
+                        "chainId": "14829513493055930288"
+                      }
+                    }
+                  },
+                  "numberOfAsks": 13,
+                  "numberOfBids": 0
+                },
+                "salesInformation": {
+                  "lastSale": 199,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 199,
+                    "changePercentage": -0.3765,
+                    "changeValue": -74,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f154-7e4e-9d83-e262c2662b5a",
+              "market": {
+                "state": {
+                  "lowestAsk": {
+                    "amount": 185,
+                    "chainId": "14829803657069619538"
+                  },
+                  "highestBid": null,
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 1,
+                      "lowest": {
+                        "amount": 185,
+                        "chainId": "14829803657069619538"
+                      }
+                    }
+                  },
+                  "numberOfAsks": 1,
+                  "numberOfBids": 0
+                },
+                "salesInformation": {
+                  "lastSale": 0,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 0,
+                    "changePercentage": null,
+                    "changeValue": 0,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f155-726c-a53e-92177f9c5670",
+              "market": {
+                "state": {
+                  "lowestAsk": {
+                    "amount": 181,
+                    "chainId": "14824131699289669065"
+                  },
+                  "highestBid": null,
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 13,
+                      "lowest": {
+                        "amount": 181,
+                        "chainId": "14824131699289669065"
+                      }
+                    }
+                  },
+                  "numberOfAsks": 13,
+                  "numberOfBids": 0
+                },
+                "salesInformation": {
+                  "lastSale": 262,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 262,
+                    "changePercentage": null,
+                    "changeValue": 0,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f156-70a3-8e04-a7d62739cf5d",
+              "market": {
+                "state": {
+                  "lowestAsk": {
+                    "amount": 185,
+                    "chainId": "14829803652070086416"
+                  },
+                  "highestBid": null,
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 3,
+                      "lowest": {
+                        "amount": 185,
+                        "chainId": "14829803652070086416"
+                      }
+                    }
+                  },
+                  "numberOfAsks": 3,
+                  "numberOfBids": 0
+                },
+                "salesInformation": {
+                  "lastSale": 0,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 0,
+                    "changePercentage": null,
+                    "changeValue": 0,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f153-7c62-a5c6-148f1d1cd24c",
+              "market": {
+                "state": {
+                  "lowestAsk": {
+                    "amount": 274,
+                    "chainId": "14829867926505242632"
+                  },
+                  "highestBid": null,
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 2,
+                      "lowest": {
+                        "amount": 274,
+                        "chainId": "14829867926505242632"
+                      }
+                    }
+                  },
+                  "numberOfAsks": 2,
+                  "numberOfBids": 0
+                },
+                "salesInformation": {
+                  "lastSale": 0,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 0,
+                    "changePercentage": null,
+                    "changeValue": 0,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f153-7c8a-9b5b-4838dd4f0e8f",
+              "market": {
+                "state": {
+                  "lowestAsk": null,
+                  "highestBid": {
+                    "amount": 135
+                  },
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 0,
+                      "lowest": null
+                    }
+                  },
+                  "numberOfAsks": 0,
+                  "numberOfBids": 1
+                },
+                "salesInformation": {
+                  "lastSale": 0,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 0,
+                    "changePercentage": null,
+                    "changeValue": 0,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f155-7a95-a727-1abd6501ac67",
+              "market": {
+                "state": {
+                  "lowestAsk": null,
+                  "highestBid": null,
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 0,
+                      "lowest": null
+                    }
+                  },
+                  "numberOfAsks": 0,
+                  "numberOfBids": 0
+                },
+                "salesInformation": {
+                  "lastSale": 0,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 0,
+                    "changePercentage": null,
+                    "changeValue": 0,
+                    "sameFees": null
+                  }
+                }
+              }
+            },
+            {
+              "id": "019b51b6-f13c-7be7-ba4f-b560b8ecb020",
+              "market": {
+                "state": {
+                  "lowestAsk": null,
+                  "highestBid": null,
+                  "askServiceLevels": {
+                    "expressNextDay": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressExpedited": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "expressStandard": {
+                      "count": 0,
+                      "lowest": null,
+                      "delivery": null
+                    },
+                    "standard": {
+                      "count": 0,
+                      "lowest": null
+                    }
+                  },
+                  "numberOfAsks": 0,
+                  "numberOfBids": 0
+                },
+                "salesInformation": {
+                  "lastSale": 0,
+                  "salesLast72Hours": 0
+                },
+                "statistics": {
+                  "lastSale": {
+                    "amount": 0,
+                    "changePercentage": null,
+                    "changeValue": 0,
+                    "sameFees": null
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "url": "https://stockx.com/api/p/e",
+    "found": {
+      "market": {
+        "state": {
+          "askServiceLevels": {
+            "expressExpedited": {
+              "count": 0,
+              "lowest": null
+            },
+            "expressStandard": {
+              "count": 0,
+              "lowest": null
+            }
+          },
+          "lowestAsk": {
+            "amount": 130
+          },
+          "highestBid": null
+        },
+        "statistics": {
+          "lastSale": {
+            "amount": 0
+          }
+        }
+      },
+      "lowestAsk": {
+        "amount": 130
+      },
+      "highestBid": null
+    },
+    "raw": {
+      "data": {
+        "product": {
+          "id": "019b51b5-fd70-76bf-9984-44a92762ff34",
+          "productCategory": "sneakers",
+          "related": {
+            "results": [
+              {
+                "adIdentifier": null,
+                "adInventoryId": null,
+                "adServiceLevel": "STANDARD",
+                "node": {
+                  "__typename": "Product",
+                  "id": "019b51b5-f914-7c9a-a57f-f814b7bc57a9",
+                  "favorite": null,
+                  "urlKey": "air-jordan-luka-5-venom-gs",
+                  "productCategory": "sneakers",
+                  "primaryCategory": "Air Jordan",
+                  "brand": "Jordan",
+                  "name": "Venom (GS)",
+                  "model": "Jordan Luka 5",
+                  "listingType": "STANDARD",
+                  "lockBuying": false,
+                  "lockSelling": false,
+                  "title": "Jordan Luka 5 Venom (GS)",
+                  "gender": "kids",
+                  "browseVerticals": [
+                    "sneakers"
+                  ],
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 0,
+                          "lowest": null
+                        },
+                        "expressStandard": {
+                          "count": 0,
+                          "lowest": null
+                        }
+                      },
+                      "lowestAsk": {
+                        "amount": 130
+                      },
+                      "highestBid": null
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 0
+                      }
+                    }
+                  },
+                  "media": {
+                    "smallImageUrl": "https://images.stockx.com/images/Air-Jordan-Luka-5-Venom-GS.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1766605327"
+                  },
+                  "variants": [
+                    {
+                      "id": "019b51b7-102e-7d60-989f-a71cb2e22a74",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b7-102e-7834-850e-1c59c01916e3",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b7-102f-7286-86c1-2235f78340fa",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b7-102e-74b7-93e5-561b8b915897",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b7-102e-7f2c-a9b4-43a9b64387ce",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b7-102e-7511-9831-a35ed53b25b9",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b7-102e-7a4d-a1a6-74b7ee9874af",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b7-102f-761e-ae97-efe08ca9dedf",
+                      "hidden": false
+                    }
+                  ]
+                }
+              },
+              {
+                "adIdentifier": "2X0OTCsLJ9PBPwsnIFGirz6KYI840X4W6pAmcB4pC9YO79an6J4pCRARcncSCp4QiZCOiPio6h6RCnWPCJAO6h8p6J6O79Yo6vep6PcRCfknd1mmcpCOiWnlJC1bWn01502O08-2W0-204Y968nD6CuE39aBMOmDMKjD6LbCIrYOsOmBJKqD3amD68sCM9aPW",
+                "adInventoryId": "web_pdp_related_products_carousel",
+                "adServiceLevel": "EXPRESS_STANDARD",
+                "node": {
+                  "__typename": "Variant",
+                  "id": "b14c882d-f05e-4ee1-bcf0-544904b61bdf",
+                  "favorite": null,
+                  "sizeChart": {
+                    "baseSize": "10",
+                    "baseType": "us m",
+                    "displayOptions": [
+                      {
+                        "size": "US M 10",
+                        "type": "us m"
+                      },
+                      {
+                        "size": "UK 9",
+                        "type": "uk"
+                      },
+                      {
+                        "size": "CM 28",
+                        "type": "cm"
+                      },
+                      {
+                        "size": "KR 280",
+                        "type": "kr"
+                      },
+                      {
+                        "size": "EU 44",
+                        "type": "eu"
+                      },
+                      {
+                        "size": "US W 11.5",
+                        "type": "us w"
+                      }
+                    ]
+                  },
+                  "traits": {
+                    "size": "10",
+                    "sizeDescriptor": "Size"
+                  },
+                  "product": {
+                    "__typename": "Product",
+                    "id": "1b95fca9-a108-432e-a80d-2a818f4eca8e",
+                    "favorite": null,
+                    "urlKey": "nike-kd-18-rain-city",
+                    "productCategory": "sneakers",
+                    "primaryCategory": "KD",
+                    "brand": "Nike",
+                    "name": "Rain City",
+                    "model": "Nike KD 18",
+                    "listingType": "STANDARD",
+                    "lockBuying": false,
+                    "lockSelling": false,
+                    "title": "Nike KD 18 Rain City",
+                    "gender": "men",
+                    "browseVerticals": [
+                      "sneakers"
+                    ],
+                    "market": {
+                      "state": {
+                        "askServiceLevels": {
+                          "expressExpedited": {
+                            "count": 10,
+                            "lowest": {
+                              "amount": 113,
+                              "inventoryType": "CUSTODIAL"
+                            }
+                          },
+                          "expressStandard": {
+                            "count": 19,
+                            "lowest": {
+                              "amount": 102,
+                              "inventoryType": "DFS"
+                            }
+                          }
+                        },
+                        "lowestAsk": {
+                          "amount": 98
+                        },
+                        "highestBid": {
+                          "amount": 100
+                        }
+                      },
+                      "statistics": {
+                        "lastSale": {
+                          "amount": 107
+                        }
+                      }
+                    },
+                    "media": {
+                      "smallImageUrl": "https://images.stockx.com/images/Nike-KD-18-Rain-City-Product.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1757441286"
+                    },
+                    "variants": [
+                      {
+                        "id": "94fb1bec-c6d1-4af5-ba94-22c18213845a",
+                        "hidden": false
+                      },
+                      {
+                        "id": "f24486a6-15d3-48b9-b269-50d57ad6ac80",
+                        "hidden": false
+                      },
+                      {
+                        "id": "98adb04d-1497-4872-92ec-e5a0c8a171f4",
+                        "hidden": false
+                      },
+                      {
+                        "id": "ff02e157-75ee-46c9-8e1e-bde9c3b207d0",
+                        "hidden": false
+                      },
+                      {
+                        "id": "83d47756-29ed-4b54-b34f-f43098cb039a",
+                        "hidden": false
+                      },
+                      {
+                        "id": "390ee648-749e-46b8-8c33-e07331d0cbad",
+                        "hidden": false
+                      },
+                      {
+                        "id": "71cde844-7262-43c5-8ea1-076d4830ab03",
+                        "hidden": false
+                      },
+                      {
+                        "id": "aadd2495-91b0-4060-8e05-31fe0340c968",
+                        "hidden": false
+                      },
+                      {
+                        "id": "7bf0c06d-dccf-4473-b441-04600116900e",
+                        "hidden": false
+                      },
+                      {
+                        "id": "9ed289a3-9634-4b4c-8d8f-2e230328c626",
+                        "hidden": false
+                      },
+                      {
+                        "id": "0a08c050-b1ff-4b4c-9a6f-36fb6991fad6",
+                        "hidden": false
+                      },
+                      {
+                        "id": "efb9a3d1-66db-4250-8be1-7ca07d10c787",
+                        "hidden": false
+                      },
+                      {
+                        "id": "77ff4572-dabe-4605-8774-08bdc0a46121",
+                        "hidden": false
+                      },
+                      {
+                        "id": "b14c882d-f05e-4ee1-bcf0-544904b61bdf",
+                        "hidden": false
+                      },
+                      {
+                        "id": "9fdb16d8-9cdc-4296-b5bb-e2db2e76ff44",
+                        "hidden": false
+                      },
+                      {
+                        "id": "f4a8b701-965d-49ed-8ee3-a9dec3f6bed6",
+                        "hidden": false
+                      },
+                      {
+                        "id": "47fb3239-21a5-4876-89ab-1685f59ac4e1",
+                        "hidden": false
+                      },
+                      {
+                        "id": "bac5865d-8dcc-4ee2-b24f-1db1f7b6701b",
+                        "hidden": false
+                      },
+                      {
+                        "id": "cb03d453-36ff-4239-bed6-bae8ce6d641f",
+                        "hidden": false
+                      },
+                      {
+                        "id": "2746f6aa-e0ea-4059-9ae7-385d2f7fc63a",
+                        "hidden": false
+                      },
+                      {
+                        "id": "c1f264f9-ecbf-4312-96c6-999d49f247d9",
+                        "hidden": false
+                      },
+                      {
+                        "id": "a4ea995b-8a26-4565-b458-e275dd747520",
+                        "hidden": false
+                      },
+                      {
+                        "id": "ee9dbe11-3fbb-48e0-8f2f-6777140aa43d",
+                        "hidden": false
+                      },
+                      {
+                        "id": "4799a82b-2982-4b23-99a3-1083ba4532bc",
+                        "hidden": false
+                      },
+                      {
+                        "id": "956617b1-ee20-4994-900a-b9e1e39b7c30",
+                        "hidden": false
+                      },
+                      {
+                        "id": "5fafe9a9-215c-45e8-8011-8a5230177b2c",
+                        "hidden": false
+                      }
+                    ]
+                  },
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 3,
+                          "lowest": {
+                            "amount": 130,
+                            "inventoryType": "CUSTODIAL"
+                          }
+                        },
+                        "expressStandard": {
+                          "count": 6,
+                          "lowest": {
+                            "amount": 130,
+                            "inventoryType": "CUSTODIAL"
+                          }
+                        }
+                      },
+                      "lowestAsk": {
+                        "amount": 107
+                      },
+                      "highestBid": {
+                        "amount": 81
+                      }
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 129
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "adIdentifier": null,
+                "adInventoryId": null,
+                "adServiceLevel": "STANDARD",
+                "node": {
+                  "__typename": "Product",
+                  "id": "019b51b5-b9c9-73eb-b9c4-aae1a1a5a4c1",
+                  "favorite": null,
+                  "urlKey": "air-jordan-luka-5-venom-ps",
+                  "productCategory": "sneakers",
+                  "primaryCategory": "Air Jordan",
+                  "brand": "Jordan",
+                  "name": "Venom (PS)",
+                  "model": "Jordan Luka 5",
+                  "listingType": "STANDARD",
+                  "lockBuying": false,
+                  "lockSelling": false,
+                  "title": "Jordan Luka 5 Venom (PS)",
+                  "gender": "kids",
+                  "browseVerticals": [
+                    "sneakers"
+                  ],
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 0,
+                          "lowest": null
+                        },
+                        "expressStandard": {
+                          "count": 0,
+                          "lowest": null
+                        }
+                      },
+                      "lowestAsk": {
+                        "amount": 181
+                      },
+                      "highestBid": null
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 181
+                      }
+                    }
+                  },
+                  "media": {
+                    "smallImageUrl": "https://images.stockx.com/images/Air-Jordan-Luka-5-Venom-PS.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1766605360"
+                  },
+                  "variants": [
+                    {
+                      "id": "019b51b9-b92d-7e77-847e-9be220ed619b",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b9-b92d-75fa-a816-2db5b4d15509",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b9-b92e-7361-8d2a-5c2ca15f4ee3",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b9-b92d-788f-86e9-e3b6336c32f2",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b9-b92e-7273-977a-cf10d6f154fd",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b9-b92d-7acc-8715-906e8175c8b6",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b9-b92d-7e8c-a845-fc40eebfc5f4",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b9-b92d-7e2c-bb86-1de0d1dfcb76",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b9-b92d-7e74-b54e-03d971a8d983",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b9-b92d-7b9b-9909-eda4ecf3dc40",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b9-b92e-732f-80b0-d473b1aff7ff",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b51b9-b92d-76e5-9213-72698d44b69d",
+                      "hidden": false
+                    }
+                  ]
+                }
+              },
+              {
+                "adIdentifier": "2X0OTCsLJ9PBPwsnIFGirz6KYI840X4W6pAmcB4pC9YO79an6J4pCRARcncSCp4QiZCOiPio6h6RCnWPCJAO6h8p6J6O79Yo6vep6PcRCfknd1mmcpCOiWnlJC1bWn01502O08-2W880G-204Y96KpOZSuC6HXBJ4nOcCjD3DZOIrYOc4pBJKvPJGtPJbZOsDXPW",
+                "adInventoryId": "web_pdp_related_products_carousel",
+                "adServiceLevel": "EXPRESS_STANDARD",
+                "node": {
+                  "__typename": "Variant",
+                  "id": "e3b780da-11bc-43ca-bba3-59e47e9cccaf",
+                  "favorite": null,
+                  "sizeChart": {
+                    "baseSize": "44",
+                    "baseType": "eu",
+                    "displayOptions": [
+                      {
+                        "size": "EU 44",
+                        "type": "eu"
+                      },
+                      {
+                        "size": "CM 27.5",
+                        "type": "cm"
+                      },
+                      {
+                        "size": "KR 275",
+                        "type": "kr"
+                      },
+                      {
+                        "size": "US M 10",
+                        "type": "us m"
+                      },
+                      {
+                        "size": "US W 11.5",
+                        "type": "us w"
+                      }
+                    ]
+                  },
+                  "traits": {
+                    "size": "44",
+                    "sizeDescriptor": "Size"
+                  },
+                  "product": {
+                    "__typename": "Product",
+                    "id": "5b7ee712-409f-428e-94dd-67d84efcd52e",
+                    "favorite": null,
+                    "urlKey": "rigorer-ar1-silent-night",
+                    "productCategory": "sneakers",
+                    "primaryCategory": "Other Brands",
+                    "brand": "Rigorer",
+                    "name": "Silent Night",
+                    "model": "Rigorer AR1",
+                    "listingType": "STANDARD",
+                    "lockBuying": false,
+                    "lockSelling": false,
+                    "title": "Rigorer AR1 Silent Night",
+                    "gender": "men",
+                    "browseVerticals": [
+                      "sneakers"
+                    ],
+                    "market": {
+                      "state": {
+                        "askServiceLevels": {
+                          "expressExpedited": {
+                            "count": 17,
+                            "lowest": {
+                              "amount": 82,
+                              "inventoryType": "CUSTODIAL"
+                            }
+                          },
+                          "expressStandard": {
+                            "count": 17,
+                            "lowest": {
+                              "amount": 82,
+                              "inventoryType": "CUSTODIAL"
+                            }
+                          }
+                        },
+                        "lowestAsk": {
+                          "amount": 82
+                        },
+                        "highestBid": null
+                      },
+                      "statistics": {
+                        "lastSale": {
+                          "amount": 92
+                        }
+                      }
+                    },
+                    "media": {
+                      "smallImageUrl": "https://images.stockx.com/images/Rigorer-AR1-Silent-Night.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1730718838"
+                    },
+                    "variants": [
+                      {
+                        "id": "7773c8dd-8175-4dd7-892f-26c9fc209da0",
+                        "hidden": false
+                      },
+                      {
+                        "id": "48b19281-9a1c-497e-8221-573a500d0b0a",
+                        "hidden": false
+                      },
+                      {
+                        "id": "fbf36f77-46b2-4f67-9e98-3412427899e0",
+                        "hidden": false
+                      },
+                      {
+                        "id": "377a397a-da9e-4f15-92c6-2b53b36a8b7e",
+                        "hidden": false
+                      },
+                      {
+                        "id": "65dfd83c-b5bf-4167-a9de-3d4ddc0207e7",
+                        "hidden": false
+                      },
+                      {
+                        "id": "5e50c151-35e3-4989-a5a9-80c2542295eb",
+                        "hidden": false
+                      },
+                      {
+                        "id": "bf4f2225-113f-446e-9681-25ada9f326f7",
+                        "hidden": false
+                      },
+                      {
+                        "id": "1de42eb1-b586-4cf1-8bb7-742749123771",
+                        "hidden": true
+                      },
+                      {
+                        "id": "b428c16e-289f-427e-aaa0-5f9cdd162b41",
+                        "hidden": false
+                      },
+                      {
+                        "id": "3fc876db-46b1-4b75-baf6-17e4e0ce3846",
+                        "hidden": false
+                      },
+                      {
+                        "id": "53a5e60a-04f9-47ef-964e-dfef500685df",
+                        "hidden": true
+                      },
+                      {
+                        "id": "e3b780da-11bc-43ca-bba3-59e47e9cccaf",
+                        "hidden": false
+                      },
+                      {
+                        "id": "f95a5d84-88a6-48b5-b51e-72d221f16f22",
+                        "hidden": false
+                      },
+                      {
+                        "id": "a4967866-2aba-4116-b38a-cf167056162c",
+                        "hidden": false
+                      },
+                      {
+                        "id": "617fcc56-e25e-4de9-b1e0-188f05d092b2",
+                        "hidden": false
+                      },
+                      {
+                        "id": "29939346-fa2a-46fd-9c54-e2ced60f44da",
+                        "hidden": false
+                      },
+                      {
+                        "id": "a67bda22-7d10-4aa7-904d-d09c09cfc9c8",
+                        "hidden": false
+                      },
+                      {
+                        "id": "309c35c0-b568-424f-b0b5-c9fa479138c5",
+                        "hidden": true
+                      },
+                      {
+                        "id": "24358e1a-83f5-4854-b161-b6ece16cf617",
+                        "hidden": false
+                      },
+                      {
+                        "id": "445a660a-f30d-4374-a1d9-0acc7f688bc0",
+                        "hidden": false
+                      }
+                    ]
+                  },
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 4,
+                          "lowest": {
+                            "amount": 97,
+                            "inventoryType": "CUSTODIAL"
+                          }
+                        },
+                        "expressStandard": {
+                          "count": 4,
+                          "lowest": {
+                            "amount": 97,
+                            "inventoryType": "CUSTODIAL"
+                          }
+                        }
+                      },
+                      "lowestAsk": {
+                        "amount": 96
+                      },
+                      "highestBid": null
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 97
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "adIdentifier": null,
+                "adInventoryId": null,
+                "adServiceLevel": "STANDARD",
+                "node": {
+                  "__typename": "Product",
+                  "id": "c9985fdb-020c-45c4-bf86-c7773136eb54",
+                  "favorite": null,
+                  "urlKey": "air-jordan-luka-77-white-gym-red-black",
+                  "productCategory": "sneakers",
+                  "primaryCategory": "Air Jordan",
+                  "brand": "Jordan",
+                  "name": "White Gym Red Black",
+                  "model": "Jordan Luka .77",
+                  "listingType": "STANDARD",
+                  "lockBuying": false,
+                  "lockSelling": false,
+                  "title": "Jordan Luka .77 White Gym Red Black",
+                  "gender": "men",
+                  "browseVerticals": [
+                    "sneakers"
+                  ],
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 0,
+                          "lowest": null
+                        },
+                        "expressStandard": {
+                          "count": 0,
+                          "lowest": null
+                        }
+                      },
+                      "lowestAsk": {
+                        "amount": 115
+                      },
+                      "highestBid": {
+                        "amount": 110
+                      }
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 101
+                      }
+                    }
+                  },
+                  "media": {
+                    "smallImageUrl": "https://images.stockx.com/images/air-jordan-luka-77-white-gym-red-black.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1744835061"
+                  },
+                  "variants": [
+                    {
+                      "id": "1cbcb44c-1304-4983-b41a-d938c05e0ee4",
+                      "hidden": false
+                    },
+                    {
+                      "id": "eb5208cd-c35f-4823-baaf-0b6f16026f76",
+                      "hidden": false
+                    },
+                    {
+                      "id": "bfa31f1e-2afc-4d0a-89ec-99a02f024794",
+                      "hidden": false
+                    },
+                    {
+                      "id": "3df58433-d3e1-4391-8de3-6cc703103216",
+                      "hidden": false
+                    },
+                    {
+                      "id": "b0da6d2d-9921-43c5-b43e-92605e054e36",
+                      "hidden": false
+                    },
+                    {
+                      "id": "52854820-4a70-444d-be3f-5057683d1285",
+                      "hidden": false
+                    },
+                    {
+                      "id": "e939e247-2e3b-415b-90a1-88f5616de1aa",
+                      "hidden": false
+                    },
+                    {
+                      "id": "b8c7d21e-07d1-4b05-b448-525c6cc0dc8c",
+                      "hidden": false
+                    },
+                    {
+                      "id": "d1eddd91-b296-4e95-8eb6-48fd5b70efb8",
+                      "hidden": false
+                    },
+                    {
+                      "id": "ec8c998d-8d27-49ff-9482-e4f9d2a61a7d",
+                      "hidden": false
+                    },
+                    {
+                      "id": "b03b2fc7-e15d-4f31-bb4a-43740ea5eb6c",
+                      "hidden": false
+                    },
+                    {
+                      "id": "0f276d90-33e0-46ba-ab37-e33097f6a48d",
+                      "hidden": false
+                    },
+                    {
+                      "id": "58162040-23e0-46e6-b3f9-10dcc83f622a",
+                      "hidden": false
+                    },
+                    {
+                      "id": "c18c8856-50ee-4521-949f-9773f20e1405",
+                      "hidden": false
+                    },
+                    {
+                      "id": "6a3eed04-d4c9-4278-9006-1dcf249e157b",
+                      "hidden": false
+                    },
+                    {
+                      "id": "8850898b-5098-44e1-9cff-5e123e972ffd",
+                      "hidden": false
+                    },
+                    {
+                      "id": "90cda396-5c93-46fe-8068-50854abe7f1d",
+                      "hidden": false
+                    },
+                    {
+                      "id": "c5bccf46-97e5-4ca8-b4d9-fc9d3873aff1",
+                      "hidden": false
+                    },
+                    {
+                      "id": "c56f6d23-bdd2-4453-a0d9-8baa33cb3ed3",
+                      "hidden": false
+                    },
+                    {
+                      "id": "88868166-da4b-4c63-a93d-89da77ef9441",
+                      "hidden": false
+                    },
+                    {
+                      "id": "02252f90-6d1f-49b6-a72d-ef8cd97811fc",
+                      "hidden": false
+                    },
+                    {
+                      "id": "d7fa8c8d-d455-4927-b68d-9e8376a84703",
+                      "hidden": false
+                    },
+                    {
+                      "id": "7bb9ac56-fb8f-438d-903f-ea3712350e34",
+                      "hidden": false
+                    }
+                  ]
+                }
+              },
+              {
+                "adIdentifier": null,
+                "adInventoryId": null,
+                "adServiceLevel": "STANDARD",
+                "node": {
+                  "__typename": "Product",
+                  "id": "77d2211d-45b0-487a-9493-b8b95ad20116",
+                  "favorite": null,
+                  "urlKey": "air-jordan-luka-77-white-grey-fog",
+                  "productCategory": "sneakers",
+                  "primaryCategory": "Air Jordan",
+                  "brand": "Jordan",
+                  "name": "White Grey Fog",
+                  "model": "Jordan Luka .77",
+                  "listingType": "STANDARD",
+                  "lockBuying": false,
+                  "lockSelling": true,
+                  "title": "Jordan Luka .77 White Grey Fog",
+                  "gender": "men",
+                  "browseVerticals": [
+                    "sneakers"
+                  ],
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 0,
+                          "lowest": null
+                        },
+                        "expressStandard": {
+                          "count": 0,
+                          "lowest": null
+                        }
+                      },
+                      "lowestAsk": null,
+                      "highestBid": null
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 0
+                      }
+                    }
+                  },
+                  "media": {
+                    "smallImageUrl": "https://stockx-assets.imgix.net/media/Product-Placeholder-Default-20210415.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color"
+                  },
+                  "variants": [
+                    {
+                      "id": "02d0a77a-11e2-43d0-9853-111f4acf49d1",
+                      "hidden": false
+                    },
+                    {
+                      "id": "35e1db7b-2db6-47ae-acbc-e71e7f7d8a2d",
+                      "hidden": false
+                    },
+                    {
+                      "id": "8f465940-07f9-4419-b3c3-7c0f96b2d29c",
+                      "hidden": false
+                    },
+                    {
+                      "id": "d7f347a7-15f2-4aa5-8ffd-5f92bc6c9c1d",
+                      "hidden": false
+                    },
+                    {
+                      "id": "10cbc5c8-1f31-4678-8620-18cbb2e460d1",
+                      "hidden": false
+                    },
+                    {
+                      "id": "98bc3278-da68-4a45-8ce7-f08c2d1bfabb",
+                      "hidden": false
+                    },
+                    {
+                      "id": "32a4b762-c449-4b70-9cfa-32e2bde23477",
+                      "hidden": false
+                    },
+                    {
+                      "id": "7e1e7c0c-cc03-4a31-bae5-317e69d3d6fc",
+                      "hidden": false
+                    },
+                    {
+                      "id": "6b4ce98c-6129-43c6-823a-17da606fcdb6",
+                      "hidden": false
+                    },
+                    {
+                      "id": "b5a01a90-f970-4f0c-b343-f0d235129c71",
+                      "hidden": false
+                    },
+                    {
+                      "id": "fb940e4c-a173-4c48-be87-e9ba7cec4022",
+                      "hidden": false
+                    },
+                    {
+                      "id": "f67e409e-079c-40f9-9123-366f4f0ae3e6",
+                      "hidden": false
+                    },
+                    {
+                      "id": "ec5896f3-031b-4402-880f-b484ff44df3c",
+                      "hidden": false
+                    },
+                    {
+                      "id": "5ef017e4-2e38-4345-badf-af580882d73d",
+                      "hidden": false
+                    },
+                    {
+                      "id": "86d77530-9f6a-4676-a765-59bc24ed68a0",
+                      "hidden": false
+                    }
+                  ]
+                }
+              },
+              {
+                "adIdentifier": null,
+                "adInventoryId": null,
+                "adServiceLevel": "STANDARD",
+                "node": {
+                  "__typename": "Product",
+                  "id": "8100eca9-6ea3-452a-af80-12a42584e165",
+                  "favorite": null,
+                  "urlKey": "air-jordan-luka-77-university-blue",
+                  "productCategory": "sneakers",
+                  "primaryCategory": "Air Jordan",
+                  "brand": "Jordan",
+                  "name": "University Blue",
+                  "model": "Jordan Luka .77",
+                  "listingType": "STANDARD",
+                  "lockBuying": false,
+                  "lockSelling": true,
+                  "title": "Jordan Luka .77 University Blue",
+                  "gender": "men",
+                  "browseVerticals": [
+                    "sneakers"
+                  ],
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 0,
+                          "lowest": null
+                        },
+                        "expressStandard": {
+                          "count": 0,
+                          "lowest": null
+                        }
+                      },
+                      "lowestAsk": null,
+                      "highestBid": null
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 0
+                      }
+                    }
+                  },
+                  "media": {
+                    "smallImageUrl": "https://stockx-assets.imgix.net/media/Product-Placeholder-Default-20210415.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color"
+                  },
+                  "variants": [
+                    {
+                      "id": "78c9d9b3-08dd-49ea-841b-86ad4f66d828",
+                      "hidden": false
+                    },
+                    {
+                      "id": "2d1da1b8-3851-40ea-b81a-4b8976cb8390",
+                      "hidden": false
+                    },
+                    {
+                      "id": "77d99392-1051-4e19-8214-120b6632e389",
+                      "hidden": false
+                    },
+                    {
+                      "id": "51cc9f2f-9895-4c18-9db2-e0e3cc00d366",
+                      "hidden": false
+                    },
+                    {
+                      "id": "7b54a5c6-3622-40c6-8354-eda5665ed41d",
+                      "hidden": false
+                    },
+                    {
+                      "id": "5a86f0d1-0d0f-4784-8c44-79f79d3b320c",
+                      "hidden": false
+                    },
+                    {
+                      "id": "84e2ef15-8d59-4a05-83ed-741a66f809c7",
+                      "hidden": false
+                    },
+                    {
+                      "id": "6f7cbb0f-78d9-4f1b-b2af-c405ca84e3e1",
+                      "hidden": false
+                    },
+                    {
+                      "id": "348f4a70-1d97-4ccb-9aa9-6e30c379beca",
+                      "hidden": false
+                    },
+                    {
+                      "id": "a618d6cc-052b-4762-bff7-10a7d43dda9b",
+                      "hidden": false
+                    },
+                    {
+                      "id": "2de5cd3e-c4c4-4d34-9bae-aef0d093155a",
+                      "hidden": false
+                    },
+                    {
+                      "id": "c70c7750-cb4e-42d2-bc6c-eb304e204fda",
+                      "hidden": false
+                    },
+                    {
+                      "id": "82939476-5b24-47de-99c8-0f665b1dcbdf",
+                      "hidden": false
+                    },
+                    {
+                      "id": "8abdf2e9-7aa1-445e-8e42-e7471589b875",
+                      "hidden": false
+                    },
+                    {
+                      "id": "a722d440-2000-42c4-be93-5e76401e9d4c",
+                      "hidden": false
+                    },
+                    {
+                      "id": "ce47fcfb-a61e-43b0-9e5e-02036e4ef678",
+                      "hidden": false
+                    },
+                    {
+                      "id": "ffb62bfa-6990-4d39-ae17-61f37c61d52b",
+                      "hidden": false
+                    },
+                    {
+                      "id": "d29bf22b-64ba-4526-8eb8-1250d872847a",
+                      "hidden": false
+                    },
+                    {
+                      "id": "bb7b4051-2b30-42c7-8006-911ebf82d14a",
+                      "hidden": false
+                    },
+                    {
+                      "id": "6206b2af-1242-44a6-b4c6-36160ebb95fa",
+                      "hidden": false
+                    },
+                    {
+                      "id": "5a283fe9-5a6b-41e6-854e-8b04699cda0a",
+                      "hidden": false
+                    },
+                    {
+                      "id": "52004269-4e58-4335-bc7d-26d0e12a0bf8",
+                      "hidden": false
+                    },
+                    {
+                      "id": "e74c480a-85d3-4573-91cd-58f4aaa547ce",
+                      "hidden": false
+                    }
+                  ]
+                }
+              },
+              {
+                "adIdentifier": null,
+                "adInventoryId": null,
+                "adServiceLevel": "STANDARD",
+                "node": {
+                  "__typename": "Product",
+                  "id": "019b386a-aaff-7e3c-bb3b-ca00c2b8651a",
+                  "favorite": null,
+                  "urlKey": "air-jordan-luka-5-viper-edge",
+                  "productCategory": "sneakers",
+                  "primaryCategory": "Air Jordan",
+                  "brand": "Jordan",
+                  "name": "Viper Edge",
+                  "model": "Jordan Luka 5",
+                  "listingType": "STANDARD",
+                  "lockBuying": false,
+                  "lockSelling": false,
+                  "title": "Jordan Luka 5 Viper Edge",
+                  "gender": "men",
+                  "browseVerticals": [
+                    "sneakers"
+                  ],
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 0,
+                          "lowest": null
+                        },
+                        "expressStandard": {
+                          "count": 0,
+                          "lowest": null
+                        }
+                      },
+                      "lowestAsk": {
+                        "amount": 200
+                      },
+                      "highestBid": {
+                        "amount": 107
+                      }
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 269
+                      }
+                    }
+                  },
+                  "media": {
+                    "smallImageUrl": "https://images.stockx.com/images/air-jordan-luka-5-viper-edge.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1766785469"
+                  },
+                  "variants": [
+                    {
+                      "id": "019b386c-6a4a-716f-bc8f-9d8b9559ace9",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a49-759f-a340-f470a18d2138",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a4a-70fb-93a8-defb423cd533",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a49-7638-a1a9-d360fa47d38d",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a48-7daf-ab67-295791d64e6f",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a4a-7c69-8e0c-7804450051c9",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a4a-700a-b087-f75845b6a094",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a49-78e6-9264-e5cb1edf97d2",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a49-774b-ab90-e6c202e28e9c",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a49-7e1c-8b75-759425d34929",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a48-7f1f-af27-0d8bb721d9f4",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a49-7aff-b101-40cd34db8a2e",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a49-7367-90e4-f31b89c081bd",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a49-73a2-8cf3-276e01844ac1",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a4a-76c2-aeff-4389f4dd0e48",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a48-7ee5-bc1c-c56c22c6d4d2",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a49-7004-aa65-472781beb9d1",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a4a-745f-b019-ae64d33b943d",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a49-753d-82e1-c0dd6df2c5d7",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a49-796c-ab79-11f9284606a7",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a49-7e69-bc48-1700df3b9653",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a49-7a30-a0ce-189bfa567a7a",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a48-7a24-9c21-a806bf31021e",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a49-7188-884e-03211dfe0328",
+                      "hidden": false
+                    },
+                    {
+                      "id": "019b386c-6a48-7cca-a800-1926a5cff8e3",
+                      "hidden": false
+                    }
+                  ]
+                }
+              },
+              {
+                "adIdentifier": null,
+                "adInventoryId": null,
+                "adServiceLevel": "STANDARD",
+                "node": {
+                  "__typename": "Product",
+                  "id": "5395058e-e4f7-4f4c-981d-6621ca216dd6",
+                  "favorite": null,
+                  "urlKey": "air-jordan-luka-77-football-grey",
+                  "productCategory": "sneakers",
+                  "primaryCategory": "Air Jordan",
+                  "brand": "Jordan",
+                  "name": "Football Grey",
+                  "model": "Jordan Luka .77",
+                  "listingType": "STANDARD",
+                  "lockBuying": false,
+                  "lockSelling": false,
+                  "title": "Jordan Luka .77 Football Grey",
+                  "gender": "men",
+                  "browseVerticals": [
+                    "sneakers"
+                  ],
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 0,
+                          "lowest": null
+                        },
+                        "expressStandard": {
+                          "count": 3,
+                          "lowest": {
+                            "amount": 117,
+                            "inventoryType": "DFS"
+                          }
+                        }
+                      },
+                      "lowestAsk": {
+                        "amount": 78
+                      },
+                      "highestBid": {
+                        "amount": 75
+                      }
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 99
+                      }
+                    }
+                  },
+                  "media": {
+                    "smallImageUrl": "https://images.stockx.com/images/Air-Jordan-Luka-77-Football-Grey-Product.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1760739580"
+                  },
+                  "variants": [
+                    {
+                      "id": "c25ee86f-0e20-459a-b809-727f46f8b58b",
+                      "hidden": false
+                    },
+                    {
+                      "id": "bcb67b6e-9fcf-4bf6-83e8-78f66f4283c3",
+                      "hidden": false
+                    },
+                    {
+                      "id": "8f8ffcd8-5e9c-4336-8890-e7258f01f508",
+                      "hidden": false
+                    },
+                    {
+                      "id": "5591ada5-c878-450a-9760-7d7195597f2c",
+                      "hidden": false
+                    },
+                    {
+                      "id": "10d47505-b685-4931-bc4d-3712d487034d",
+                      "hidden": false
+                    },
+                    {
+                      "id": "1d158ccc-6f57-4b38-b155-f070cd853d64",
+                      "hidden": false
+                    },
+                    {
+                      "id": "564fdc3f-5174-4204-8cb5-238cf3bd8f19",
+                      "hidden": false
+                    },
+                    {
+                      "id": "d35e6360-c379-464f-982a-574dc143ef21",
+                      "hidden": false
+                    },
+                    {
+                      "id": "ac828da9-b51e-4b57-8b8d-1f66e8599f60",
+                      "hidden": false
+                    },
+                    {
+                      "id": "954e05f9-31e8-45dc-af90-9fbf4a6b3ba9",
+                      "hidden": false
+                    },
+                    {
+                      "id": "3bab022d-3081-47cc-83fe-95e465690749",
+                      "hidden": false
+                    },
+                    {
+                      "id": "3a0fd3d2-4441-4490-ae11-72f5f830a9ba",
+                      "hidden": false
+                    },
+                    {
+                      "id": "0e67bbf0-36eb-42da-a99f-a9787e2cdaf2",
+                      "hidden": false
+                    },
+                    {
+                      "id": "34902a00-ee02-4db0-adf9-f3ce7a88bfc9",
+                      "hidden": false
+                    },
+                    {
+                      "id": "ef0d4933-c75e-4710-aa68-80de331aa7b4",
+                      "hidden": false
+                    },
+                    {
+                      "id": "b429c12c-8835-401c-a256-fe7a7499c868",
+                      "hidden": false
+                    },
+                    {
+                      "id": "788983ab-0b74-4712-81df-422e753e0947",
+                      "hidden": false
+                    },
+                    {
+                      "id": "d3336521-f1ab-4896-b9f0-fab197d98101",
+                      "hidden": false
+                    },
+                    {
+                      "id": "329ad6e0-56fd-4113-ac55-a0365a081b36",
+                      "hidden": false
+                    },
+                    {
+                      "id": "0a8e6eba-5e7e-40cb-b03a-c65de99a8e74",
+                      "hidden": false
+                    },
+                    {
+                      "id": "c9283f76-d161-4d72-84dc-b33334496d6f",
+                      "hidden": false
+                    },
+                    {
+                      "id": "bc1537ff-4c20-465c-8b10-c9fdd015983c",
+                      "hidden": false
+                    },
+                    {
+                      "id": "df0db1fe-1f5d-4d65-a1cf-f24ba44d93e7",
+                      "hidden": false
+                    }
+                  ]
+                }
+              },
+              {
+                "adIdentifier": null,
+                "adInventoryId": null,
+                "adServiceLevel": "STANDARD",
+                "node": {
+                  "__typename": "Product",
+                  "id": "c9787f08-840f-485e-b654-dd7fa0cfac6b",
+                  "favorite": null,
+                  "urlKey": "air-jordan-luka-77-bright-mango-black",
+                  "productCategory": "sneakers",
+                  "primaryCategory": "Air Jordan",
+                  "brand": "Jordan",
+                  "name": "Bright Mango Black",
+                  "model": "Jordan Luka .77",
+                  "listingType": "STANDARD",
+                  "lockBuying": false,
+                  "lockSelling": false,
+                  "title": "Jordan Luka .77 Bright Mango Black",
+                  "gender": "men",
+                  "browseVerticals": [
+                    "sneakers"
+                  ],
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 0,
+                          "lowest": null
+                        },
+                        "expressStandard": {
+                          "count": 2,
+                          "lowest": {
+                            "amount": 138,
+                            "inventoryType": "CUSTODIAL"
+                          }
+                        }
+                      },
+                      "lowestAsk": {
+                        "amount": 108
+                      },
+                      "highestBid": {
+                        "amount": 70
+                      }
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 95
+                      }
+                    }
+                  },
+                  "media": {
+                    "smallImageUrl": "https://images.stockx.com/images/Air-Jordan-Luka-77-Bright-Mango-Black-Product.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1764105231"
+                  },
+                  "variants": [
+                    {
+                      "id": "928b7b0b-e669-492d-908a-9ba35913d133",
+                      "hidden": false
+                    },
+                    {
+                      "id": "dd033979-48a5-446e-ae46-7a78e7000841",
+                      "hidden": false
+                    },
+                    {
+                      "id": "46aa12a4-9350-4e8f-a3c6-63d2b11e5c6e",
+                      "hidden": false
+                    },
+                    {
+                      "id": "032ff72d-26c0-41b3-accd-25e88378ee14",
+                      "hidden": false
+                    },
+                    {
+                      "id": "12b208d7-2b52-4f21-9114-8ece69dee58b",
+                      "hidden": false
+                    },
+                    {
+                      "id": "697efad2-251c-4896-b423-9e69f0ab94ce",
+                      "hidden": false
+                    },
+                    {
+                      "id": "b3cd5209-dee2-4c32-b815-194730cbe36c",
+                      "hidden": false
+                    },
+                    {
+                      "id": "f6c8448c-2ad7-4d10-8852-a249a9c4cc36",
+                      "hidden": false
+                    },
+                    {
+                      "id": "58d37269-eb23-4f13-9cdb-6e637957d717",
+                      "hidden": false
+                    },
+                    {
+                      "id": "dd136941-0134-43e1-ba16-fce8294ce0a2",
+                      "hidden": false
+                    },
+                    {
+                      "id": "0161843b-0aaa-4a45-89cb-4450b97d2a96",
+                      "hidden": false
+                    },
+                    {
+                      "id": "26f865d9-8909-42d7-b3f1-d920f0e1da6e",
+                      "hidden": false
+                    },
+                    {
+                      "id": "eb506837-f589-4b3e-a028-52b2b309fe48",
+                      "hidden": false
+                    },
+                    {
+                      "id": "eabb50c6-f249-4fb0-8ba8-fe47928dc847",
+                      "hidden": false
+                    },
+                    {
+                      "id": "d5e631d3-a6d6-4164-ba1d-ed0057fae863",
+                      "hidden": false
+                    },
+                    {
+                      "id": "91541954-1d7c-4a41-a788-37b9cacc6cc3",
+                      "hidden": false
+                    },
+                    {
+                      "id": "a2337c56-5717-4578-b90e-3d13bd8fdd19",
+                      "hidden": false
+                    },
+                    {
+                      "id": "e7c23c19-aff6-4549-8892-c4c58420d887",
+                      "hidden": false
+                    },
+                    {
+                      "id": "b8f3b6b6-6e0e-4169-901d-11863c06bae6",
+                      "hidden": false
+                    },
+                    {
+                      "id": "3dfa7c23-fd13-475f-a1cb-889b0d29378f",
+                      "hidden": false
+                    },
+                    {
+                      "id": "050b1a8d-3601-4823-9e74-b3d3cde17082",
+                      "hidden": false
+                    },
+                    {
+                      "id": "de26578c-0c04-401f-a7a4-68bc0d967419",
+                      "hidden": false
+                    },
+                    {
+                      "id": "ba694448-38fb-4149-bfc9-0c3d5347285e",
+                      "hidden": false
+                    }
+                  ]
+                }
+              },
+              {
+                "adIdentifier": null,
+                "adInventoryId": null,
+                "adServiceLevel": "STANDARD",
+                "node": {
+                  "__typename": "Product",
+                  "id": "994e9221-7cf3-41fb-9dfa-f52364f15278",
+                  "favorite": null,
+                  "urlKey": "air-jordan-luka-77-white-cement",
+                  "productCategory": "sneakers",
+                  "primaryCategory": "Air Jordan",
+                  "brand": "Jordan",
+                  "name": "White Cement",
+                  "model": "Jordan Luka .77",
+                  "listingType": "STANDARD",
+                  "lockBuying": false,
+                  "lockSelling": false,
+                  "title": "Jordan Luka .77 White Cement",
+                  "gender": "men",
+                  "browseVerticals": [
+                    "sneakers"
+                  ],
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 0,
+                          "lowest": null
+                        },
+                        "expressStandard": {
+                          "count": 1,
+                          "lowest": {
+                            "amount": 259,
+                            "inventoryType": "CUSTODIAL"
+                          }
+                        }
+                      },
+                      "lowestAsk": {
+                        "amount": 131
+                      },
+                      "highestBid": {
+                        "amount": 110
+                      }
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 131
+                      }
+                    }
+                  },
+                  "media": {
+                    "smallImageUrl": "https://images.stockx.com/images/Air-Jordan-Luka-77-White-Cement-Product.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1765833542"
+                  },
+                  "variants": [
+                    {
+                      "id": "ba158b68-bfb0-4852-9fad-27ceb19f3845",
+                      "hidden": false
+                    },
+                    {
+                      "id": "53915e74-a053-4956-92d8-62619288d54b",
+                      "hidden": false
+                    },
+                    {
+                      "id": "edc9bf5c-3a1b-4840-aeb1-9d84ab4cb6c0",
+                      "hidden": false
+                    },
+                    {
+                      "id": "9547375f-3702-4d79-a1c4-c0a823600506",
+                      "hidden": false
+                    },
+                    {
+                      "id": "836b0b89-158a-4aef-889f-d58b70e60819",
+                      "hidden": false
+                    },
+                    {
+                      "id": "0f975afa-f922-4536-b1a7-97b17c1f1baa",
+                      "hidden": false
+                    },
+                    {
+                      "id": "82a6a52f-9c2a-4fe7-8014-8fed896c3951",
+                      "hidden": false
+                    },
+                    {
+                      "id": "db2976a4-ea41-474f-a59c-b0adf5b5509e",
+                      "hidden": false
+                    },
+                    {
+                      "id": "bd92b67d-cf44-446c-8b37-59c4b4abdabb",
+                      "hidden": false
+                    },
+                    {
+                      "id": "9894b5ff-b975-4a59-a696-5600469ff28d",
+                      "hidden": false
+                    },
+                    {
+                      "id": "c207861e-8629-430f-b4cf-db2386409c2c",
+                      "hidden": false
+                    },
+                    {
+                      "id": "18300155-c450-4e35-9b5c-fa6665256ed6",
+                      "hidden": false
+                    },
+                    {
+                      "id": "4033f475-1832-467f-be79-60136877a4b8",
+                      "hidden": false
+                    },
+                    {
+                      "id": "1dfd7c99-60df-4d5b-98fa-766631298f5e",
+                      "hidden": false
+                    },
+                    {
+                      "id": "be6a6d68-9a26-4e44-8986-3c160d17e07c",
+                      "hidden": false
+                    },
+                    {
+                      "id": "375a6ec6-2837-4dba-bedb-61d8f6636227",
+                      "hidden": false
+                    },
+                    {
+                      "id": "40b4999b-30d2-483d-80f0-6980f92d8276",
+                      "hidden": false
+                    }
+                  ]
+                }
+              },
+              {
+                "adIdentifier": null,
+                "adInventoryId": null,
+                "adServiceLevel": "STANDARD",
+                "node": {
+                  "__typename": "Product",
+                  "id": "3aff60de-8f84-47ce-9584-56703ae9d6b0",
+                  "favorite": null,
+                  "urlKey": "air-jordan-luka-77-white-black-fire-red",
+                  "productCategory": "sneakers",
+                  "primaryCategory": "Air Jordan",
+                  "brand": "Jordan",
+                  "name": "White Black Fire Red",
+                  "model": "Jordan Luka .77",
+                  "listingType": "STANDARD",
+                  "lockBuying": false,
+                  "lockSelling": true,
+                  "title": "Jordan Luka .77 White Black Fire Red",
+                  "gender": "men",
+                  "browseVerticals": [
+                    "sneakers"
+                  ],
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 0,
+                          "lowest": null
+                        },
+                        "expressStandard": {
+                          "count": 0,
+                          "lowest": null
+                        }
+                      },
+                      "lowestAsk": null,
+                      "highestBid": null
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 0
+                      }
+                    }
+                  },
+                  "media": {
+                    "smallImageUrl": "https://stockx-assets.imgix.net/media/Product-Placeholder-Default-20210415.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color"
+                  },
+                  "variants": [
+                    {
+                      "id": "7a3a7bab-7e8c-4e8b-9780-a5b5242ca3b3",
+                      "hidden": false
+                    },
+                    {
+                      "id": "16931ea0-3471-4f69-b14d-fb3f2b0988e0",
+                      "hidden": false
+                    },
+                    {
+                      "id": "71d68f45-ed0f-4115-b05a-a0979e23ccf5",
+                      "hidden": false
+                    },
+                    {
+                      "id": "986fac19-b207-472c-9a52-94e1aa06075c",
+                      "hidden": false
+                    },
+                    {
+                      "id": "c732aef6-1d68-4f4e-8297-1359534d1973",
+                      "hidden": false
+                    },
+                    {
+                      "id": "f7b9a623-c8ae-4e07-80db-df6679aae361",
+                      "hidden": false
+                    },
+                    {
+                      "id": "b02e9448-01e1-49ea-bfbf-60be4b72ca96",
+                      "hidden": false
+                    },
+                    {
+                      "id": "56be762b-c165-4344-a804-d17d031b9630",
+                      "hidden": false
+                    },
+                    {
+                      "id": "c855fc18-785d-427f-9785-c46f010fa213",
+                      "hidden": false
+                    },
+                    {
+                      "id": "b2bb0dc3-6f44-47a8-b681-80c69e242ed4",
+                      "hidden": false
+                    },
+                    {
+                      "id": "34cd2d00-7188-431b-b592-4984ace1097e",
+                      "hidden": false
+                    },
+                    {
+                      "id": "6efb12c3-f0a6-4e0d-8387-14a3fc338a34",
+                      "hidden": false
+                    },
+                    {
+                      "id": "1066dbb2-10ac-45e9-bfff-70288c8934b5",
+                      "hidden": false
+                    },
+                    {
+                      "id": "acc4cfa8-672e-46d0-8e5f-175ac00e9191",
+                      "hidden": false
+                    },
+                    {
+                      "id": "7a1f970c-0520-43c8-8821-afe13e4fb9ac",
+                      "hidden": false
+                    }
+                  ]
+                }
+              },
+              {
+                "adIdentifier": null,
+                "adInventoryId": null,
+                "adServiceLevel": "STANDARD",
+                "node": {
+                  "__typename": "Product",
+                  "id": "fee3525a-388e-4796-b766-11be92c0f0cd",
+                  "favorite": null,
+                  "urlKey": "air-jordan-luka-77-black-hyper-pink-barely-green",
+                  "productCategory": "sneakers",
+                  "primaryCategory": "Air Jordan",
+                  "brand": "Jordan",
+                  "name": "Black Hyper Pink Barely Green",
+                  "model": "Jordan Luka .77",
+                  "listingType": "STANDARD",
+                  "lockBuying": false,
+                  "lockSelling": false,
+                  "title": "Jordan Luka .77 Black Hyper Pink Barely Green",
+                  "gender": "men",
+                  "browseVerticals": [
+                    "sneakers"
+                  ],
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 1,
+                          "lowest": {
+                            "amount": 117,
+                            "inventoryType": "CUSTODIAL"
+                          }
+                        },
+                        "expressStandard": {
+                          "count": 1,
+                          "lowest": {
+                            "amount": 117,
+                            "inventoryType": "CUSTODIAL"
+                          }
+                        }
+                      },
+                      "lowestAsk": {
+                        "amount": 74
+                      },
+                      "highestBid": {
+                        "amount": 56
+                      }
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 100
+                      }
+                    }
+                  },
+                  "media": {
+                    "smallImageUrl": "https://images.stockx.com/images/Air-Jordan-Luka-77-Black-Hyper-Pink-Barely-Green-Product.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1748962612"
+                  },
+                  "variants": [
+                    {
+                      "id": "6796e1fe-f079-41b4-a87f-7f8f1fd1c6da",
+                      "hidden": false
+                    },
+                    {
+                      "id": "53e17fd8-2593-4cd5-ad4e-a17f9a0814fe",
+                      "hidden": false
+                    },
+                    {
+                      "id": "f3c60232-934a-4133-aa9f-d097955e36be",
+                      "hidden": false
+                    },
+                    {
+                      "id": "53009ea2-8895-44ce-8de9-80ec90debd68",
+                      "hidden": false
+                    },
+                    {
+                      "id": "232d104a-55dc-4e21-aa09-0c20364c6ba7",
+                      "hidden": false
+                    },
+                    {
+                      "id": "3edcc91c-53cf-401c-a87a-6da997dc9cb3",
+                      "hidden": false
+                    },
+                    {
+                      "id": "90e21d6b-9cd8-45c6-8dea-bac7c87e7ce4",
+                      "hidden": false
+                    },
+                    {
+                      "id": "20e59d91-f97f-4d71-b068-dae83ce4f5cf",
+                      "hidden": false
+                    },
+                    {
+                      "id": "bc665de7-1185-4d52-85ff-eb5cadff1da2",
+                      "hidden": false
+                    },
+                    {
+                      "id": "85ac1616-1288-46ce-9c47-7e7e032c487b",
+                      "hidden": false
+                    },
+                    {
+                      "id": "42b692f9-b95a-4b80-a0e6-7f02eb4d8aa4",
+                      "hidden": false
+                    },
+                    {
+                      "id": "74a723a7-fddb-442f-a505-daa142ee92f3",
+                      "hidden": false
+                    },
+                    {
+                      "id": "fec02366-95fb-4cfe-b468-1b50ebc55c06",
+                      "hidden": false
+                    },
+                    {
+                      "id": "57d437bb-1158-476b-a651-3b660ff821ef",
+                      "hidden": false
+                    },
+                    {
+                      "id": "d9a7deb4-ccba-4467-8939-28200e78d02e",
+                      "hidden": false
+                    },
+                    {
+                      "id": "47687bac-e17f-4a2a-bc55-4027c0b1190e",
+                      "hidden": false
+                    },
+                    {
+                      "id": "607b3eee-aac6-4ee6-a7c9-efc1428047fe",
+                      "hidden": false
+                    },
+                    {
+                      "id": "fe5a2518-6e90-43e5-9faa-bf6dac6bdeb1",
+                      "hidden": false
+                    },
+                    {
+                      "id": "d3fa63f7-2f61-4fee-8ae1-286582aa65bb",
+                      "hidden": false
+                    },
+                    {
+                      "id": "9d98b13c-a0b2-47dc-8560-b634cc49fb1c",
+                      "hidden": false
+                    },
+                    {
+                      "id": "9880c282-e2e6-464b-a656-847b91f07635",
+                      "hidden": false
+                    },
+                    {
+                      "id": "85bc6e8b-3dc5-4412-b785-bc8b0c74adbf",
+                      "hidden": false
+                    },
+                    {
+                      "id": "f938bca9-4a3e-4e6d-bd97-29718a2ad9fb",
+                      "hidden": false
+                    }
+                  ]
+                }
+              },
+              {
+                "adIdentifier": null,
+                "adInventoryId": null,
+                "adServiceLevel": "STANDARD",
+                "node": {
+                  "__typename": "Product",
+                  "id": "a17f26b5-0779-4d09-a64f-473b652a84ed",
+                  "favorite": null,
+                  "urlKey": "air-jordan-luka-77-black-pink-prime",
+                  "productCategory": "sneakers",
+                  "primaryCategory": "Air Jordan",
+                  "brand": "Jordan",
+                  "name": "Navidor",
+                  "model": "Jordan Luka .77",
+                  "listingType": "STANDARD",
+                  "lockBuying": false,
+                  "lockSelling": false,
+                  "title": "Jordan Luka .77 Navidor",
+                  "gender": "men",
+                  "browseVerticals": [
+                    "sneakers"
+                  ],
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 0,
+                          "lowest": null
+                        },
+                        "expressStandard": {
+                          "count": 1,
+                          "lowest": {
+                            "amount": 122,
+                            "inventoryType": "CUSTODIAL"
+                          }
+                        }
+                      },
+                      "lowestAsk": {
+                        "amount": 108
+                      },
+                      "highestBid": {
+                        "amount": 26
+                      }
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 119
+                      }
+                    }
+                  },
+                  "media": {
+                    "smallImageUrl": "https://images.stockx.com/images/Air-Jordan-Luka-77-Black-Pink-Prime-Product.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1764623542"
+                  },
+                  "variants": [
+                    {
+                      "id": "ff9b320f-c5cf-4886-9fc8-a61cbea26607",
+                      "hidden": false
+                    },
+                    {
+                      "id": "cc15d759-5fec-4aab-a61b-67872b45b2a7",
+                      "hidden": false
+                    },
+                    {
+                      "id": "4962774d-226a-4344-93bc-c70f9bc9fcaf",
+                      "hidden": false
+                    },
+                    {
+                      "id": "c39c27a9-c751-4f0d-ad76-7d7fa8fd1285",
+                      "hidden": false
+                    },
+                    {
+                      "id": "626976cd-a156-408c-a067-56da663c9aa2",
+                      "hidden": false
+                    },
+                    {
+                      "id": "ea094f8b-e647-4fbe-9e78-c996f675f8c5",
+                      "hidden": false
+                    },
+                    {
+                      "id": "bc64facb-8e15-4083-aebe-f363f847292c",
+                      "hidden": false
+                    },
+                    {
+                      "id": "93d299c3-1725-45c5-9ab3-3028f77143d5",
+                      "hidden": false
+                    },
+                    {
+                      "id": "b28a6a36-6161-415e-b0a1-8777f34b4054",
+                      "hidden": false
+                    },
+                    {
+                      "id": "c51bd47e-3d19-42cf-a80d-29274f0f2c09",
+                      "hidden": false
+                    },
+                    {
+                      "id": "60f25319-1ef5-4c40-949c-a5e72869080a",
+                      "hidden": false
+                    },
+                    {
+                      "id": "c8a0cdaa-a797-4ce7-ae20-84df61a27ab2",
+                      "hidden": false
+                    },
+                    {
+                      "id": "b04a4246-86c3-44df-a3d4-f3adb85f7d74",
+                      "hidden": false
+                    },
+                    {
+                      "id": "34c14a67-c4a5-41f6-bf01-0fac03c382bd",
+                      "hidden": false
+                    },
+                    {
+                      "id": "1fe731fc-fe86-4edc-b08b-22d8658ff025",
+                      "hidden": false
+                    }
+                  ]
+                }
+              },
+              {
+                "adIdentifier": null,
+                "adInventoryId": null,
+                "adServiceLevel": "STANDARD",
+                "node": {
+                  "__typename": "Product",
+                  "id": "e774d3b7-66bb-440b-9b10-c6803ea4905b",
+                  "favorite": null,
+                  "urlKey": "air-jordan-5-retro-jade-horizon",
+                  "productCategory": "sneakers",
+                  "primaryCategory": "Air Jordan",
+                  "brand": "Jordan",
+                  "name": "Jade Horizon",
+                  "model": "Jordan 5 Retro",
+                  "listingType": "STANDARD",
+                  "lockBuying": false,
+                  "lockSelling": false,
+                  "title": "Jordan 5 Retro Jade Horizon",
+                  "gender": "men",
+                  "browseVerticals": [
+                    "sneakers"
+                  ],
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 10,
+                          "lowest": {
+                            "amount": 130,
+                            "inventoryType": "CUSTODIAL"
+                          }
+                        },
+                        "expressStandard": {
+                          "count": 21,
+                          "lowest": {
+                            "amount": 130,
+                            "inventoryType": "CUSTODIAL"
+                          }
+                        }
+                      },
+                      "lowestAsk": {
+                        "amount": 130
+                      },
+                      "highestBid": {
+                        "amount": 190
+                      }
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 212
+                      }
+                    }
+                  },
+                  "media": {
+                    "smallImageUrl": "https://images.stockx.com/images/Air-Jordan-5-Retro-Jade-Horizon-Product.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1738193358"
+                  },
+                  "variants": [
+                    {
+                      "id": "7c858eee-6284-447c-9fcd-02bec7bdcabd",
+                      "hidden": false
+                    },
+                    {
+                      "id": "aa8ebb30-ff0c-4698-9bc7-2380438ffe46",
+                      "hidden": false
+                    },
+                    {
+                      "id": "479cbd37-b8e5-4f71-9663-d4b58118de66",
+                      "hidden": false
+                    },
+                    {
+                      "id": "f6f4baa3-5239-44a0-8ad9-3120253034e3",
+                      "hidden": false
+                    },
+                    {
+                      "id": "8bcc5a11-e439-4892-a775-86ac7fd7034b",
+                      "hidden": false
+                    },
+                    {
+                      "id": "b1aa6c2c-c329-48a3-9158-3813336ec016",
+                      "hidden": false
+                    },
+                    {
+                      "id": "a4073d9f-f5ae-4832-b352-4d1012875bbe",
+                      "hidden": false
+                    },
+                    {
+                      "id": "71d5f2cc-43ed-40f0-935b-a0138f0cf92b",
+                      "hidden": false
+                    },
+                    {
+                      "id": "3913401a-43d6-4234-b0ac-0f45b26ea0e7",
+                      "hidden": false
+                    },
+                    {
+                      "id": "1067ec8b-9faa-4022-b10b-248edbf71e2f",
+                      "hidden": false
+                    },
+                    {
+                      "id": "60ccb994-5ceb-4420-ae4f-a2f5fe5ac802",
+                      "hidden": false
+                    },
+                    {
+                      "id": "ea44b740-b32c-4d61-8210-17e04a6a9d17",
+                      "hidden": false
+                    },
+                    {
+                      "id": "4190fe9c-d1ac-413b-a657-1067208f4838",
+                      "hidden": false
+                    },
+                    {
+                      "id": "115c0d7b-269e-4a65-9230-93f9bca5d00c",
+                      "hidden": false
+                    },
+                    {
+                      "id": "9a04b3b5-41e1-47e0-b33d-0c4df7756a10",
+                      "hidden": false
+                    },
+                    {
+                      "id": "f4fa7cec-4487-484b-ae9c-a8f5e75a1ff1",
+                      "hidden": false
+                    },
+                    {
+                      "id": "d1bab65d-7113-426f-a2e2-146bd7e98f8f",
+                      "hidden": false
+                    },
+                    {
+                      "id": "084507e6-bcc2-4948-91b4-527c174f76ef",
+                      "hidden": false
+                    },
+                    {
+                      "id": "1cd8836f-6ca6-48d1-8c6d-0d859f094be3",
+                      "hidden": false
+                    },
+                    {
+                      "id": "e31b1e80-b13a-4ea3-8f6c-2ee2d492f52f",
+                      "hidden": false
+                    },
+                    {
+                      "id": "f1ba4106-0ad0-4c2b-9ef8-8672bc7f0bdd",
+                      "hidden": false
+                    },
+                    {
+                      "id": "20b4f6b5-7d73-46b9-9a6a-d30f151bc6a9",
+                      "hidden": false
+                    },
+                    {
+                      "id": "b34effca-68ca-46a6-a49c-59fd18c75d4d",
+                      "hidden": false
+                    },
+                    {
+                      "id": "e691f30a-4274-4ca0-9142-61f8aea05f30",
+                      "hidden": false
+                    },
+                    {
+                      "id": "4cc1aa33-d28a-41b5-aabd-f2ba779fd32e",
+                      "hidden": false
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "url": "https://stockx.com/api/p/e",
+    "found": {
+      "market": {
+        "state": {
+          "askServiceLevels": {
+            "expressExpedited": {
+              "count": 1,
+              "lowest": {
+                "amount": 471,
+                "inventoryType": "CUSTODIAL"
+              }
+            },
+            "expressStandard": {
+              "count": 1,
+              "lowest": {
+                "amount": 471,
+                "inventoryType": "CUSTODIAL"
+              }
+            }
+          },
+          "highestBid": {
+            "amount": 345,
+            "updatedAt": "2025-12-28T16:03:54Z"
+          },
+          "lowestAsk": {
+            "amount": 471,
+            "updatedAt": "2025-12-16T17:56:35Z"
+          }
+        },
+        "currencyCode": "USD",
+        "statistics": {
+          "lastSale": {
+            "amount": 330
+          },
+          "last72Hours": {
+            "salesCount": 0
+          },
+          "annual": {
+            "salesCount": 2
+          },
+          "last90Days": {
+            "averagePrice": 0,
+            "salesCount": 0
+          }
+        }
+      },
+      "highestBid": {
+        "amount": 345,
+        "updatedAt": "2025-12-28T16:03:54Z"
+      },
+      "lowestAsk": {
+        "amount": 471,
+        "updatedAt": "2025-12-16T17:56:35Z"
+      }
+    },
+    "raw": {
+      "data": {
+        "productCollection": {
+          "results": {
+            "edges": [
+              {
+                "isAd": true,
+                "adIdentifier": "2X3DuBNY81bEAhIwzYHySUyziIH0W48a0sPM4nOcPXCJ0vCc8oOcPZPJSsCpXcOZLaPZ5ZDcGrOpPcC39YPJ0rP6OoOp0vCMGtD6OpCpPbDsCuE64sPZ5a6DwPWCi6808e0J01-2W0-204Y968rDM8uCs8uBJSvOJWjD6GsPYrYDZ0tBJSsCcOnD3bXE64vCW",
+                "adServiceLevel": "EXPRESS_STANDARD",
+                "adInventoryId": "web_home_rfy_tile",
+                "node": {
+                  "__typename": "Variant",
+                  "id": "b55b83b8-79a8-4d6f-b607-762f149a8a92",
+                  "sizeChart": {
+                    "baseSize": "",
+                    "baseType": "us",
+                    "displayOptions": [
+                      {
+                        "size": "US ",
+                        "type": "us"
+                      }
+                    ]
+                  },
+                  "product": {
+                    "__typename": "Product",
+                    "id": "8aacfd06-8938-4c4b-afb6-6829d58026c9",
+                    "title": "Hot Wheels RLC Nissan Skyline GT-R (BNR34) Spectraflame Race Team Blue",
+                    "brand": "Hot Wheels",
+                    "browseVerticals": [
+                      "collectibles"
+                    ],
+                    "gender": "unisex",
+                    "productCategory": "collectibles",
+                    "categories": {
+                      "default": [
+                        {
+                          "alias": "collectibles"
+                        },
+                        {
+                          "alias": "toys"
+                        }
+                      ]
+                    },
+                    "primaryCategory": "Other Collectibles",
+                    "listingType": "STANDARD",
+                    "name": "RLC Nissan Skyline GT-R (BNR34)",
+                    "urlKey": "hot-wheels-nissan-skyline-gt-r-bnr34-rlc-spectraflame-race-team-blue",
+                    "uuid": "8aacfd06-8938-4c4b-afb6-6829d58026c9",
+                    "sizeDescriptor": "Size",
+                    "favorite": null,
+                    "variants": [
+                      {
+                        "id": "b55b83b8-79a8-4d6f-b607-762f149a8a92"
+                      }
+                    ],
+                    "media": {
+                      "smallImageUrl": "https://images.stockx.com/images/Hot-Wheels-Nissan-Skyline-GT-R-BNR34-RLC-Spectraflame-Race-Team-Blue.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1620335071"
+                    },
+                    "market": {
+                      "state": {
+                        "askServiceLevels": {
+                          "expressExpedited": {
+                            "count": 1,
+                            "lowest": {
+                              "amount": 471,
+                              "inventoryType": "CUSTODIAL"
+                            }
+                          },
+                          "expressStandard": {
+                            "count": 1,
+                            "lowest": {
+                              "amount": 471,
+                              "inventoryType": "CUSTODIAL"
+                            }
+                          }
+                        },
+                        "highestBid": {
+                          "amount": 345,
+                          "updatedAt": "2025-12-28T16:03:54Z"
+                        },
+                        "lowestAsk": {
+                          "amount": 471,
+                          "updatedAt": "2025-12-16T17:56:35Z"
+                        }
+                      },
+                      "currencyCode": "USD",
+                      "statistics": {
+                        "lastSale": {
+                          "amount": 330
+                        },
+                        "last72Hours": {
+                          "salesCount": 0
+                        },
+                        "annual": {
+                          "salesCount": 2
+                        },
+                        "last90Days": {
+                          "averagePrice": 0,
+                          "salesCount": 0
+                        }
+                      }
+                    },
+                    "traits": [
+                      {
+                        "name": "Release Date",
+                        "value": "2019-11-12"
+                      },
+                      {
+                        "name": "Retail Price",
+                        "value": "25"
+                      }
+                    ]
+                  },
+                  "market": {
+                    "currencyCode": "USD",
+                    "state": {
+                      "highestBid": {
+                        "amount": 345,
+                        "updatedAt": "2025-12-28T16:03:54Z"
+                      },
+                      "lowestAsk": {
+                        "amount": 471,
+                        "updatedAt": "2025-12-16T17:56:35Z"
+                      },
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 1,
+                          "lowest": {
+                            "amount": 471,
+                            "inventoryType": "CUSTODIAL"
+                          }
+                        },
+                        "expressStandard": {
+                          "count": 1,
+                          "lowest": {
+                            "amount": 471,
+                            "inventoryType": "CUSTODIAL"
+                          }
+                        }
+                      }
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 330
+                      },
+                      "last72Hours": {
+                        "salesCount": 0
+                      },
+                      "annual": {
+                        "salesCount": 2
+                      },
+                      "last90Days": {
+                        "averagePrice": 0,
+                        "salesCount": 0
+                      }
+                    }
+                  },
+                  "favorite": null
+                }
+              },
+              {
+                "isAd": false,
+                "adIdentifier": null,
+                "adServiceLevel": "STANDARD",
+                "adInventoryId": null,
+                "node": {
+                  "__typename": "Product",
+                  "id": "dd72f32c-a86d-496a-98cb-cb2055cbb544",
+                  "title": "Nike Mind 002 Light Smoke Grey",
+                  "brand": "Nike",
+                  "browseVerticals": [
+                    "sneakers"
+                  ],
+                  "gender": "men",
+                  "productCategory": "sneakers",
+                  "categories": {
+                    "default": [
+                      {
+                        "alias": "sneakers"
+                      },
+                      {
+                        "alias": "performance"
+                      }
+                    ]
+                  },
+                  "primaryCategory": "Nike Other",
+                  "listingType": "STANDARD",
+                  "name": "Light Smoke Grey",
+                  "urlKey": "nike-mind-002-light-smoke-grey",
+                  "uuid": "dd72f32c-a86d-496a-98cb-cb2055cbb544",
+                  "sizeDescriptor": "Size",
+                  "favorite": null,
+                  "variants": [
+                    {
+                      "id": "d05c6a53-d28e-4d9b-9d17-07aa227146f7"
+                    },
+                    {
+                      "id": "a5f4fa5d-7d2f-4ec3-8dcb-054ea87e2ae9"
+                    },
+                    {
+                      "id": "b88b3a14-c382-4180-bf0c-95099ee9d777"
+                    },
+                    {
+                      "id": "1caa72e3-f444-4d08-a89f-d466e6ee6a67"
+                    },
+                    {
+                      "id": "af8c321e-18e6-4118-a3ee-2f7ff73af74d"
+                    },
+                    {
+                      "id": "48086b35-6457-435b-90db-93b796a3f202"
+                    },
+                    {
+                      "id": "620f3bd6-3fd9-4ced-8431-f9a85ec3a6c6"
+                    },
+                    {
+                      "id": "5d96da27-b0bb-4b6e-85e4-5b0511a532a5"
+                    },
+                    {
+                      "id": "ef0f2631-9c30-4ca6-b312-20e4b3b5addd"
+                    },
+                    {
+                      "id": "e7eb0804-4463-45be-8315-a89a6a9f0abf"
+                    },
+                    {
+                      "id": "12f94532-344d-4f9f-a0dd-6875fc8d1ae4"
+                    },
+                    {
+                      "id": "d0822702-87af-4019-8131-f4289e9d3c5a"
+                    },
+                    {
+                      "id": "449bfcd0-70fa-4530-a3ab-22fad9faea99"
+                    },
+                    {
+                      "id": "a070f7e3-265e-4310-a71c-6693be3e009e"
+                    },
+                    {
+                      "id": "951b4e13-a8ff-437a-80de-fdfb0b9889ea"
+                    },
+                    {
+                      "id": "be984122-fff4-4399-a9e0-b1d953156bde"
+                    },
+                    {
+                      "id": "39e9f52b-75bf-4769-b580-02e01d3d5929"
+                    },
+                    {
+                      "id": "1ee42e75-527c-4606-8dd6-de8dcd3a89e0"
+                    },
+                    {
+                      "id": "55cad130-3ef1-4dcf-aff7-e88ddd4de0f6"
+                    },
+                    {
+                      "id": "2b599b55-2af8-43aa-8007-2bb7110293d8"
+                    }
+                  ],
+                  "media": {
+                    "smallImageUrl": "https://images.stockx.com/images/Nike-Mind-002-Light-Smoke-Grey.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1761319099"
+                  },
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 0,
+                          "lowest": null
+                        },
+                        "expressStandard": {
+                          "count": 10,
+                          "lowest": {
+                            "amount": 203,
+                            "inventoryType": "DFS"
+                          }
+                        }
+                      },
+                      "highestBid": {
+                        "amount": 200,
+                        "updatedAt": "2026-01-08T17:04:02Z"
+                      },
+                      "lowestAsk": {
+                        "amount": 183,
+                        "updatedAt": "2026-01-08T18:36:04Z"
+                      }
+                    },
+                    "currencyCode": "USD",
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 182
+                      },
+                      "last72Hours": {
+                        "salesCount": 198
+                      },
+                      "annual": {
+                        "salesCount": 198
+                      },
+                      "last90Days": {
+                        "averagePrice": 217,
+                        "salesCount": 202
+                      }
+                    }
+                  },
+                  "traits": [
+                    {
+                      "name": "Retail Price",
+                      "value": "145"
+                    },
+                    {
+                      "name": "Release Date",
+                      "value": "2026-01-08"
+                    }
+                  ]
+                }
+              },
+              {
+                "isAd": true,
+                "adIdentifier": "2X3DuBNY81bEAhIwzYHySUyziIH0W48a0sPM4nOcPXCJ0vCc8oOcPZPJSsCpXcOZLaPZ5ZDcGrOpPcC39YPJ0rP6OoOp0vCMGtD6OpCpPbDsCuE64sPZ5a6DwPWCi6808e0J01-2W880G-204Y964mDcGvE3OqBMLYD68jD6CsCYrXCpOsBM9bD65YOsGnOMKnCG",
+                "adServiceLevel": "STANDARD",
+                "adInventoryId": "web_home_rfy_tile",
+                "node": {
+                  "__typename": "Variant",
+                  "id": "a06d9864-eb4b-4c62-a366-be4abcd1ae11",
+                  "sizeChart": {
+                    "baseSize": "10.5",
+                    "baseType": "us m",
+                    "displayOptions": [
+                      {
+                        "size": "US M 10.5",
+                        "type": "us m"
+                      },
+                      {
+                        "size": "UK 9.5",
+                        "type": "uk"
+                      },
+                      {
+                        "size": "CM 28.5",
+                        "type": "cm"
+                      },
+                      {
+                        "size": "KR 285",
+                        "type": "kr"
+                      },
+                      {
+                        "size": "EU 44.5",
+                        "type": "eu"
+                      },
+                      {
+                        "size": "US W 12",
+                        "type": "us w"
+                      }
+                    ]
+                  },
+                  "product": {
+                    "__typename": "Product",
+                    "id": "5ef5e6fd-465e-400d-8b7a-6cd9f6862bb0",
+                    "title": "Jordan 4 Retro Rare Air (White Lettering)",
+                    "brand": "Jordan",
+                    "browseVerticals": [
+                      "sneakers"
+                    ],
+                    "gender": "men",
+                    "productCategory": "sneakers",
+                    "categories": {
+                      "default": [
+                        {
+                          "alias": "sneakers"
+                        },
+                        {
+                          "alias": "lifestyle"
+                        }
+                      ]
+                    },
+                    "primaryCategory": "Air Jordan",
+                    "listingType": "STANDARD",
+                    "name": "Rare Air (White Lettering)",
+                    "urlKey": "air-jordan-4-retro-rare-air-white-lettering",
+                    "uuid": "5ef5e6fd-465e-400d-8b7a-6cd9f6862bb0",
+                    "sizeDescriptor": "Size",
+                    "favorite": null,
+                    "variants": [
+                      {
+                        "id": "f67731af-64ad-49b8-9d46-1bb565d21d6d"
+                      },
+                      {
+                        "id": "16b9f353-487d-4019-a7c2-ba5bf01c2e43"
+                      },
+                      {
+                        "id": "ffadfe45-18b7-467d-abdc-51d4bbf31d91"
+                      },
+                      {
+                        "id": "d7a7b1f9-6654-49ae-a773-02c9eceb4c46"
+                      },
+                      {
+                        "id": "63879cd9-2590-484c-8094-706d4b4bf267"
+                      },
+                      {
+                        "id": "5bebb81d-8afc-4dee-bed5-b32ccf889b0b"
+                      },
+                      {
+                        "id": "77c80df1-e7db-428c-a088-062fa8983211"
+                      },
+                      {
+                        "id": "2b35a3b7-d697-4271-ac06-d9b015722083"
+                      },
+                      {
+                        "id": "101b7439-5df5-4bfc-a169-da1982a772ab"
+                      },
+                      {
+                        "id": "d8f83f9b-ff59-4bfd-a509-7f8baf4d9ab0"
+                      },
+                      {
+                        "id": "6f262b3c-e50c-4432-9ade-d9f0dd5e871f"
+                      },
+                      {
+                        "id": "cbc27f94-3d64-4011-af30-a7db5ea7f7d4"
+                      },
+                      {
+                        "id": "cff85489-e057-4f1d-8c1f-60f99ccfc127"
+                      },
+                      {
+                        "id": "b7fc2fdf-97dd-48b5-a541-0440451f94f5"
+                      },
+                      {
+                        "id": "a06d9864-eb4b-4c62-a366-be4abcd1ae11"
+                      },
+                      {
+                        "id": "65711101-1a59-407c-a32f-9d945a69d327"
+                      },
+                      {
+                        "id": "666f19e0-50cf-4d42-b187-e6692269f06a"
+                      },
+                      {
+                        "id": "74fabe05-5b76-4bf1-a51a-de933c7825e2"
+                      },
+                      {
+                        "id": "6985aefb-bcfb-42d5-b83c-d901ac127a82"
+                      },
+                      {
+                        "id": "2ee658ac-d8d4-491f-8436-7b81f87288f8"
+                      },
+                      {
+                        "id": "c6e2ed93-4bf7-47d4-a1c3-80b9dce81061"
+                      },
+                      {
+                        "id": "34f3194f-9ef3-4e9c-ac8b-14222331eb75"
+                      },
+                      {
+                        "id": "7e0733bf-e3bb-41cc-a1d2-1b3588ad935d"
+                      },
+                      {
+                        "id": "8cb9079d-8369-4a10-97c4-13e96037472c"
+                      },
+                      {
+                        "id": "b52e0def-aed8-44f1-bc6a-dda5c98f9e39"
+                      }
+                    ],
+                    "media": {
+                      "smallImageUrl": "https://images.stockx.com/images/Air-Jordan-4-Retro-Rare-Air-Product.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1741385182"
+                    },
+                    "market": {
+                      "state": {
+                        "askServiceLevels": {
+                          "expressExpedited": {
+                            "count": 219,
+                            "lowest": {
+                              "amount": 167,
+                              "inventoryType": "CUSTODIAL"
+                            }
+                          },
+                          "expressStandard": {
+                            "count": 494,
+                            "lowest": {
+                              "amount": 167,
+                              "inventoryType": "CUSTODIAL"
+                            }
+                          }
+                        },
+                        "highestBid": {
+                          "amount": 269,
+                          "updatedAt": "2025-12-15T16:13:33Z"
+                        },
+                        "lowestAsk": {
+                          "amount": 165,
+                          "updatedAt": "2026-01-08T19:46:30Z"
+                        }
+                      },
+                      "currencyCode": "USD",
+                      "statistics": {
+                        "lastSale": {
+                          "amount": 232
+                        },
+                        "last72Hours": {
+                          "salesCount": 185
+                        },
+                        "annual": {
+                          "salesCount": 17611
+                        },
+                        "last90Days": {
+                          "averagePrice": 192,
+                          "salesCount": 7644
+                        }
+                      }
+                    },
+                    "traits": [
+                      {
+                        "name": "Retail Price",
+                        "value": "220"
+                      },
+                      {
+                        "name": "Release Date",
+                        "value": "2025-07-26"
+                      }
+                    ]
+                  },
+                  "market": {
+                    "currencyCode": "USD",
+                    "state": {
+                      "highestBid": {
+                        "amount": 172,
+                        "updatedAt": "2026-01-01T23:55:47Z"
+                      },
+                      "lowestAsk": {
+                        "amount": 181,
+                        "updatedAt": "2026-01-08T06:13:24Z"
+                      },
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 14,
+                          "lowest": {
+                            "amount": 188,
+                            "inventoryType": "CUSTODIAL"
+                          }
+                        },
+                        "expressStandard": {
+                          "count": 27,
+                          "lowest": {
+                            "amount": 188,
+                            "inventoryType": "CUSTODIAL"
+                          }
+                        }
+                      }
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 181
+                      },
+                      "last72Hours": {
+                        "salesCount": 26
+                      },
+                      "annual": {
+                        "salesCount": 1891
+                      },
+                      "last90Days": {
+                        "averagePrice": 187,
+                        "salesCount": 882
+                      }
+                    }
+                  },
+                  "favorite": null
+                }
+              },
+              {
+                "isAd": false,
+                "adIdentifier": null,
+                "adServiceLevel": "STANDARD",
+                "adInventoryId": null,
+                "node": {
+                  "__typename": "Product",
+                  "id": "019aef26-58ff-778a-8c78-d3550ec708b3",
+                  "title": "Nike Mind 001 Slide Light Bone",
+                  "brand": "Nike",
+                  "browseVerticals": [
+                    "sneakers",
+                    "shoes"
+                  ],
+                  "gender": "men",
+                  "productCategory": "sneakers",
+                  "categories": {
+                    "default": [
+                      {
+                        "alias": "shoes"
+                      },
+                      {
+                        "alias": "slides-and-sandals"
+                      }
+                    ]
+                  },
+                  "primaryCategory": "Nike Other",
+                  "listingType": "STANDARD",
+                  "name": "Light Bone",
+                  "urlKey": "nike-mind-001-slide-light-bone",
+                  "uuid": "019aef26-58ff-778a-8c78-d3550ec708b3",
+                  "sizeDescriptor": "Size",
+                  "favorite": null,
+                  "variants": [
+                    {
+                      "id": "019aef26-cf02-7599-9857-4684b5f39178"
+                    },
+                    {
+                      "id": "019aef26-cf01-7625-a67e-cf840b66bf59"
+                    },
+                    {
+                      "id": "019aef26-cf02-72c8-aa5d-482418c5cf97"
+                    },
+                    {
+                      "id": "019aef26-cf01-7d05-b953-4735380710df"
+                    },
+                    {
+                      "id": "019aef26-cf02-74db-8d07-c4d72a04c272"
+                    },
+                    {
+                      "id": "019aef26-cf01-792c-8738-19ccb610907b"
+                    },
+                    {
+                      "id": "019aef26-cf02-7a48-b577-bb4cf0abefdb"
+                    },
+                    {
+                      "id": "019aef26-cf02-71e6-8b30-0a75efc67cd4"
+                    },
+                    {
+                      "id": "019aef26-cf01-70dd-8d94-75aa0bac0357"
+                    },
+                    {
+                      "id": "019aef26-cf03-70c5-b281-116be9d2dd43"
+                    },
+                    {
+                      "id": "019aef26-cf01-7d77-b750-1c76f172cb8c"
+                    },
+                    {
+                      "id": "019aef26-cf03-72dc-ab3b-bbb80d712d13"
+                    },
+                    {
+                      "id": "019aef26-cf02-783a-8a84-b5ac264435ac"
+                    },
+                    {
+                      "id": "019aef26-cf02-7488-a75c-abb6f3e20af9"
+                    },
+                    {
+                      "id": "019aef26-cf02-73e8-bd1f-8d1b22c53723"
+                    },
+                    {
+                      "id": "019aef26-cf01-79a0-8530-e700226c2ecc"
+                    },
+                    {
+                      "id": "019aef26-cf03-7133-9506-cf171b5d3993"
+                    },
+                    {
+                      "id": "019aef26-cf01-7a96-a575-c5b91e7fd783"
+                    },
+                    {
+                      "id": "019aef26-cf01-75a1-b6ab-f65974ac6178"
+                    },
+                    {
+                      "id": "019aef26-cf02-7ab0-bc25-0de6af4ebec9"
+                    }
+                  ],
+                  "media": {
+                    "smallImageUrl": "https://images.stockx.com/images/Nike-Mind-001-Slide-Light-Bone.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1764949250"
+                  },
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 0,
+                          "lowest": null
+                        },
+                        "expressStandard": {
+                          "count": 38,
+                          "lowest": {
+                            "amount": 169,
+                            "inventoryType": "DFS"
+                          }
+                        }
+                      },
+                      "highestBid": {
+                        "amount": 378,
+                        "updatedAt": "2026-01-08T17:49:11Z"
+                      },
+                      "lowestAsk": {
+                        "amount": 121,
+                        "updatedAt": "2026-01-08T18:27:30Z"
+                      }
+                    },
+                    "currencyCode": "USD",
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 146
+                      },
+                      "last72Hours": {
+                        "salesCount": 505
+                      },
+                      "annual": {
+                        "salesCount": 506
+                      },
+                      "last90Days": {
+                        "averagePrice": 153,
+                        "salesCount": 506
+                      }
+                    }
+                  },
+                  "traits": [
+                    {
+                      "name": "Retail Price",
+                      "value": "95"
+                    },
+                    {
+                      "name": "Release Date",
+                      "value": "2026-01-08"
+                    }
+                  ]
+                }
+              },
+              {
+                "isAd": true,
+                "adIdentifier": "2X3DuBNY81bEAhIwzYHySUyziIH0W48a0sPM4nOcPXCJ0vCc8oOcPZPJSsCpXcOZLaPZ5ZDcGrOpPcC39YPJ0rP6OoOp0vCMGtD6OpCpPbDsCuE64sPZ5a6DwPWCi6808e0J01-2W880W-204Y96HcDJ5cCs8uBMKnD3KjD3SvCoquPJPaBJCqC6OuCcKqCZ5YCm",
+                "adServiceLevel": "STANDARD",
+                "adInventoryId": "web_home_rfy_tile",
+                "node": {
+                  "__typename": "Variant",
+                  "id": "df51f3b8-e145-4793-8e6d-340f82e421b3",
+                  "sizeChart": {
+                    "baseSize": "12",
+                    "baseType": "us m",
+                    "displayOptions": [
+                      {
+                        "size": "US M 12",
+                        "type": "us m"
+                      },
+                      {
+                        "size": "UK 11",
+                        "type": "uk"
+                      },
+                      {
+                        "size": "CM 30",
+                        "type": "cm"
+                      },
+                      {
+                        "size": "KR 300",
+                        "type": "kr"
+                      },
+                      {
+                        "size": "EU 46",
+                        "type": "eu"
+                      },
+                      {
+                        "size": "US W 13.5",
+                        "type": "us w"
+                      }
+                    ]
+                  },
+                  "product": {
+                    "__typename": "Product",
+                    "id": "5308fc27-373e-44a8-a6e4-3feeff9a4038",
+                    "title": "Jordan 1 Retro Low OG SP Fragment x Travis Scott",
+                    "brand": "Jordan",
+                    "browseVerticals": [
+                      "sneakers"
+                    ],
+                    "gender": "men",
+                    "productCategory": "sneakers",
+                    "categories": {
+                      "default": [
+                        {
+                          "alias": "sneakers"
+                        },
+                        {
+                          "alias": "lifestyle"
+                        }
+                      ]
+                    },
+                    "primaryCategory": "Air Jordan",
+                    "listingType": "STANDARD",
+                    "name": "Fragment x Travis Scott",
+                    "urlKey": "air-jordan-1-low-fragment-design-x-travis-scott",
+                    "uuid": "5308fc27-373e-44a8-a6e4-3feeff9a4038",
+                    "sizeDescriptor": "Size",
+                    "favorite": null,
+                    "variants": [
+                      {
+                        "id": "22429a6f-35f2-4d7a-9db7-1eac33098185"
+                      },
+                      {
+                        "id": "5e5c94c8-06d8-49e6-b651-11192cbbe489"
+                      },
+                      {
+                        "id": "be2c973e-fafa-40ad-9c3d-a57c9531ba45"
+                      },
+                      {
+                        "id": "4f64529b-ed03-4b22-92dc-ea1e0685cae8"
+                      },
+                      {
+                        "id": "41a90548-68a2-471a-923a-5235c2fe488c"
+                      },
+                      {
+                        "id": "e6b3a845-1854-4d4e-944a-b86b0bee130c"
+                      },
+                      {
+                        "id": "4b610e1c-405c-4299-ad8d-ce98c78c4d8c"
+                      },
+                      {
+                        "id": "b143ed58-b26e-4b76-8c84-7bed98d27d73"
+                      },
+                      {
+                        "id": "411483b2-0798-490b-b771-e9e6d128062f"
+                      },
+                      {
+                        "id": "d7790c0a-8660-464b-b7fa-8c7832f34961"
+                      },
+                      {
+                        "id": "ff9cf4bc-d4b6-4fc2-8dc3-9ee0a7edea75"
+                      },
+                      {
+                        "id": "6fbcd21a-4339-42d5-9aed-c9f707b7bbdd"
+                      },
+                      {
+                        "id": "19acd225-44f3-4f36-96ea-af7e0894dd94"
+                      },
+                      {
+                        "id": "4c191144-6c63-48c7-9b28-1492ee9c8c65"
+                      },
+                      {
+                        "id": "76e4c8fa-ccce-484e-b14e-c530c1a20a8e"
+                      },
+                      {
+                        "id": "d901dd9d-0c4d-44f3-9cb7-1569ba47ad4c"
+                      },
+                      {
+                        "id": "df51f3b8-e145-4793-8e6d-340f82e421b3"
+                      },
+                      {
+                        "id": "825b8ba7-2f91-4f32-8758-e17b1ed0fa44"
+                      },
+                      {
+                        "id": "b1255d9b-dbe5-4760-8ffd-b74edbcf0944"
+                      },
+                      {
+                        "id": "cc3e2922-3168-42c9-8ce3-b63aa3bf765f"
+                      },
+                      {
+                        "id": "3705e16f-d3c4-4a85-85f0-4ce65b03c451"
+                      },
+                      {
+                        "id": "838c28d1-a68e-4fee-99c5-706de572e238"
+                      }
+                    ],
+                    "media": {
+                      "smallImageUrl": "https://images.stockx.com/images/Air-Jordan-1-Low-fragment-design-x-Travis-Scott-Product.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1738193358"
+                    },
+                    "market": {
+                      "state": {
+                        "askServiceLevels": {
+                          "expressExpedited": {
+                            "count": 24,
+                            "lowest": {
+                              "amount": 1699,
+                              "inventoryType": "CUSTODIAL"
+                            }
+                          },
+                          "expressStandard": {
+                            "count": 38,
+                            "lowest": {
+                              "amount": 1699,
+                              "inventoryType": "CUSTODIAL"
+                            }
+                          }
+                        },
+                        "highestBid": {
+                          "amount": 2500,
+                          "updatedAt": "2026-01-07T03:56:20Z"
+                        },
+                        "lowestAsk": {
+                          "amount": 1280,
+                          "updatedAt": "2026-01-08T03:00:54Z"
+                        }
+                      },
+                      "currencyCode": "USD",
+                      "statistics": {
+                        "lastSale": {
+                          "amount": 1620
+                        },
+                        "last72Hours": {
+                          "salesCount": 9
+                        },
+                        "annual": {
+                          "salesCount": 1273
+                        },
+                        "last90Days": {
+                          "averagePrice": 1822,
+                          "salesCount": 296
+                        }
+                      }
+                    },
+                    "traits": [
+                      {
+                        "name": "Retail Price",
+                        "value": "150"
+                      },
+                      {
+                        "name": "Release Date",
+                        "value": "2021-08-13"
+                      }
+                    ]
+                  },
+                  "market": {
+                    "currencyCode": "USD",
+                    "state": {
+                      "highestBid": {
+                        "amount": 1806,
+                        "updatedAt": "2026-01-06T18:54:30Z"
+                      },
+                      "lowestAsk": {
+                        "amount": 2000,
+                        "updatedAt": "2026-01-02T13:59:28Z"
+                      },
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 3,
+                          "lowest": {
+                            "amount": 2119,
+                            "inventoryType": "CUSTODIAL"
+                          }
+                        },
+                        "expressStandard": {
+                          "count": 4,
+                          "lowest": {
+                            "amount": 2119,
+                            "inventoryType": "CUSTODIAL"
+                          }
+                        }
+                      }
+                    },
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 2000
+                      },
+                      "last72Hours": {
+                        "salesCount": 0
+                      },
+                      "annual": {
+                        "salesCount": 105
+                      },
+                      "last90Days": {
+                        "averagePrice": 2003,
+                        "salesCount": 29
+                      }
+                    }
+                  },
+                  "favorite": null
+                }
+              },
+              {
+                "isAd": false,
+                "adIdentifier": null,
+                "adServiceLevel": "STANDARD",
+                "adInventoryId": null,
+                "node": {
+                  "__typename": "Product",
+                  "id": "0199e9b7-8093-7b0a-9fc6-c6a7519b5021",
+                  "title": "Nike Mind 001 Slide Solar Red",
+                  "brand": "Nike",
+                  "browseVerticals": [
+                    "sneakers",
+                    "shoes"
+                  ],
+                  "gender": "men",
+                  "productCategory": "sneakers",
+                  "categories": {
+                    "default": [
+                      {
+                        "alias": "shoes"
+                      },
+                      {
+                        "alias": "slides-and-sandals"
+                      }
+                    ]
+                  },
+                  "primaryCategory": "Nike Other",
+                  "listingType": "STANDARD",
+                  "name": "Solar Red",
+                  "urlKey": "nike-mind-001-slide-solar-red",
+                  "uuid": "0199e9b7-8093-7b0a-9fc6-c6a7519b5021",
+                  "sizeDescriptor": "Size",
+                  "favorite": null,
+                  "variants": [
+                    {
+                      "id": "0199e9b8-a77b-700d-9c6e-8894ba07fea7"
+                    },
+                    {
+                      "id": "0199e9b8-a77a-7a3b-a8bc-eb4569ced959"
+                    },
+                    {
+                      "id": "0199e9b8-a77a-78db-b956-a72585b40e3d"
+                    },
+                    {
+                      "id": "0199e9b8-a77a-75bc-861d-81778369ff90"
+                    },
+                    {
+                      "id": "0199e9b8-a77a-7a14-b8d8-d9c47d3036cf"
+                    },
+                    {
+                      "id": "0199e9b8-a77a-7db7-8c1e-7a52c634a575"
+                    },
+                    {
+                      "id": "0199e9b8-a77a-7eb5-a347-a08264f9bd2e"
+                    },
+                    {
+                      "id": "0199e9b8-a77b-7065-92d8-9cf464980bbd"
+                    },
+                    {
+                      "id": "0199e9b8-a77a-7a11-808e-7337dbf54bd3"
+                    },
+                    {
+                      "id": "0199e9b8-a77a-7ac0-ba1f-2f63eabfc30c"
+                    },
+                    {
+                      "id": "0199e9b8-a77b-70c6-b0ab-f28c35115bd2"
+                    },
+                    {
+                      "id": "0199e9b8-a77a-77f4-9b83-3e54c066f609"
+                    }
+                  ],
+                  "media": {
+                    "smallImageUrl": "https://images.stockx.com/images/Nike-Mind-001-Slide-Solar-Red.jpg?fit=fill&bg=FFFFFF&w=300&h=214&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1760563219"
+                  },
+                  "market": {
+                    "state": {
+                      "askServiceLevels": {
+                        "expressExpedited": {
+                          "count": 0,
+                          "lowest": null
+                        },
+                        "expressStandard": {
+                          "count": 23,
+                          "lowest": {
+                            "amount": 185,
+                            "inventoryType": "DFS"
+                          }
+                        }
+                      },
+                      "highestBid": {
+                        "amount": 150,
+                        "updatedAt": "2026-01-08T19:06:17Z"
+                      },
+                      "lowestAsk": {
+                        "amount": 137,
+                        "updatedAt": "2026-01-08T20:00:10Z"
+                      }
+                    },
+                    "currencyCode": "USD",
+                    "statistics": {
+                      "lastSale": {
+                        "amount": 136
+                      },
+                      "last72Hours": {
+                        "salesCount": 432
+                      },
+                      "annual": {
+                        "salesCount": 441
+                      },
+                      "last90Days": {
+                        "averagePrice": 161,
+                        "salesCount": 442
+                      }
+                    }
+                  },
+                  "traits": [
+                    {
+                      "name": "Retail Price",
+                      "value": "95"
+                    },
+                    {
+                      "name": "Release Date",
+                      "value": "2026-01-08"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,4 @@
+2026/01/08-21:24:45.635 9b70 Reusing MANIFEST C:\Users\vgams\Desktop\Vanderbilt\sneakers_project\pw_profile\Default\IndexedDB\https_api.sardine.ai_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/08-21:24:45.636 9b70 Recovering log #18
+2026/01/08-21:24:45.639 9b70 Reusing old log C:\Users\vgams\Desktop\Vanderbilt\sneakers_project\pw_profile\Default\IndexedDB\https_api.sardine.ai_0.indexeddb.leveldb/000018.log 
+2026/01/08-21:24:52.018 b3a0 Manual compaction at level-0 from '\x00\x12\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x13\x00\x00\x00' @ 0 : 0; will stop at (end)

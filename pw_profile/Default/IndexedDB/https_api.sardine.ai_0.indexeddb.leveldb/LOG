@@ -1,0 +1,13 @@
+2026/01/08-21:26:07.270 f250 Reusing MANIFEST C:\Users\vgams\Desktop\Vanderbilt\sneakers_project\pw_profile\Default\IndexedDB\https_api.sardine.ai_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/08-21:26:07.271 f250 Recovering log #18
+2026/01/08-21:26:07.273 f250 Reusing old log C:\Users\vgams\Desktop\Vanderbilt\sneakers_project\pw_profile\Default\IndexedDB\https_api.sardine.ai_0.indexeddb.leveldb/000018.log 
+2026/01/08-21:26:14.441 f250 Level-0 table #23: started
+2026/01/08-21:26:14.447 f250 Level-0 table #23: 40359 bytes OK
+2026/01/08-21:26:14.450 f250 Delete type=0 #18
+2026/01/08-21:26:14.451 f250 Manual compaction at level-0 from '\x00\x13\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x14\x00\x00\x00' @ 0 : 0; will stop at '\x00\x13\x01\x03\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 5727 : 1
+2026/01/08-21:26:14.451 f250 Compacting 1@0 + 1@1 files
+2026/01/08-21:26:14.457 f250 Generated table #24@0: 396 keys, 4593 bytes
+2026/01/08-21:26:14.457 f250 Compacted 1@0 + 1@1 files => 4593 bytes
+2026/01/08-21:26:14.459 f250 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/01/08-21:26:14.460 f250 Delete type=2 #23
+2026/01/08-21:26:14.460 f250 Manual compaction at level-0 from '\x00\x13\x01\x03\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 5727 : 1 .. '\x00\x14\x00\x00\x00' @ 0 : 0; will stop at (end)

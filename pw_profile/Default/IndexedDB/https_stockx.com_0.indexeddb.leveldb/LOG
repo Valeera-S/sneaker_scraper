@@ -1,0 +1,13 @@
+2026/01/08-21:26:07.141 f250 Reusing MANIFEST C:\Users\vgams\Desktop\Vanderbilt\sneakers_project\pw_profile\Default\IndexedDB\https_stockx.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/08-21:26:07.141 f250 Recovering log #7
+2026/01/08-21:26:07.141 f250 Reusing old log C:\Users\vgams\Desktop\Vanderbilt\sneakers_project\pw_profile\Default\IndexedDB\https_stockx.com_0.indexeddb.leveldb/000007.log 
+2026/01/08-21:26:07.189 f250 Level-0 table #11: started
+2026/01/08-21:26:07.192 f250 Level-0 table #11: 1354 bytes OK
+2026/01/08-21:26:07.197 f250 Delete type=0 #7
+2026/01/08-21:26:07.198 f250 Manual compaction at level-0 from '\x00\x12\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x13\x00\x00\x00' @ 0 : 0; will stop at '\x00\x12\x01\x03\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 1571 : 1
+2026/01/08-21:26:07.198 f250 Compacting 1@0 + 1@1 files
+2026/01/08-21:26:07.202 f250 Generated table #12@0: 40 keys, 1005 bytes
+2026/01/08-21:26:07.202 f250 Compacted 1@0 + 1@1 files => 1005 bytes
+2026/01/08-21:26:07.206 f250 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/01/08-21:26:07.207 f250 Delete type=2 #11
+2026/01/08-21:26:07.208 f250 Manual compaction at level-0 from '\x00\x12\x01\x03\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 1571 : 1 .. '\x00\x13\x00\x00\x00' @ 0 : 0; will stop at (end)
